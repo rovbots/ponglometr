@@ -1,0 +1,80 @@
+term,category,polish_equivalent,weight
+deadline,Corporate,termin ostateczny,1.0
+dedlajn,Phonetic,termin ostateczny,1.2
+feedback,Corporate,informacja zwrotna,1.0
+fitbek,Phonetic,informacja zwrotna,1.2
+call,Corporate,rozmowa / spotkanie online,1.0
+research,Corporate,analiza / badanie,1.0
+zresearchować,Hybrid,zbadać / przeanalizować,1.5
+focus,Corporate,skupienie / priorytet,1.0
+zfocusować,Hybrid,skupić się,1.5
+target,Corporate,cel,1.0
+stargetować,Hybrid,ukierunkować / wyznaczyć cel,1.5
+brief,Corporate,wytyczne / zarys,1.0
+zbriefować,Hybrid,przekazać wytyczne,1.5
+pitch,Corporate,prezentacja / oferta,1.0
+pitchować,Hybrid,prezentować ofertę,1.5
+estymacja,Corporate,szacunek / wycena,1.2
+estymować,Hybrid,szacować,1.5
+case,Corporate,przypadek / sprawa,1.0
+kejs,Phonetic,przypadek / sprawa,1.2
+onboarding,Corporate,wdrożenie pracownika,1.0
+offboarding,Corporate,rozstanie z pracownikiem,1.0
+meeting,Corporate,spotkanie,1.0
+miting,Phonetic,spotkanie,1.2
+skill,Corporate,umiejętność,1.0
+skille,Hybrid,umiejętności,1.3
+mindset,Corporate,nastawienie / sposób myślenia,1.0
+benchmark,Corporate,punkt odniesienia,1.0
+brainstorm,Corporate,burza mózgów,1.0
+follow-up,Corporate,przypomnienie / ciąg dalszy,1.0
+followup,Corporate,przypomnienie / ciąg dalszy,1.0
+asap,Corporate,jak najszybciej,1.2
+task,Corporate,zadanie,1.0
+taski,Hybrid,zadania,1.3
+roadmap,Tech,plan rozwoju,1.0
+roadmapa,Hybrid,plan rozwoju,1.3
+deploy,Tech,wdrożenie,1.0
+zdeployować,Hybrid,wdrożyć,1.5
+bug,Tech,błąd,1.0
+bugi,Hybrid,błędy,1.3
+feature,Tech,funkcja,1.0
+featur,Phonetic,funkcja,1.2
+update,Tech,aktualizacja,1.0
+zupdatować,Hybrid,zaktualizować,1.5
+backup,Tech,kopia zapasowa,1.0
+scrollować,Hybrid,przewijać,1.3
+scrollowanie,Hybrid,przewijanie,1.3
+stream,Media,transmisja na żywo,1.0
+streamować,Hybrid,transmitować na żywo,1.4
+content,Media,treść / materiały,1.0
+kontent,Phonetic,treść / materiały,1.2
+reach,Media,zasięg,1.0
+engagement,Media,zaangażowanie,1.0
+insight,Media,wniosek / spostrzeżenie,1.0
+insajt,Phonetic,wniosek / spostrzeżenie,1.2
+storytelling,Media,snucie opowieści / narracja,1.0
+branding,Media,budowanie marki,1.0
+event,Media,wydarzenie,1.0
+iwent,Phonetic,wydarzenie,1.2
+cringe,Lifestyle,żenada / wstyd,1.0
+krynż,Phonetic,żenada / wstyd,1.2
+cringeowy,Hybrid,żenujący,1.5
+vibe,Lifestyle,klimat / atmosfera,1.0
+wajb,Phonetic,klimat / atmosfera,1.2
+relatable,Lifestyle,bliski / zrozumiały,1.0
+randomowy,Hybrid,przypadkowy,1.4
+randomowo,Hybrid,przypadkowo,1.4
+overthinking,Lifestyle,nadmierne rozmyślanie,1.0
+red flag,Lifestyle,sygnał ostrzegawczy,1.0
+green flag,Lifestyle,dobry znak,1.0
+hype,Lifestyle,szum / ekscytacja,1.0
+hajp,Phonetic,szum / ekscytacja,1.2
+nahajpować,Hybrid,nakręcić / rozreklamować,1.5
+cancelować,Hybrid,bojkotować / unieważniać,1.5
+scancelować,Hybrid,zbojkotować / unieważnić,1.5
+challenge,Lifestyle,wyzwanie,1.0
+czelendż,Phonetic,wyzwanie,1.2
+lifestyle,Lifestyle,styl życia,1.0
+must-have,Lifestyle,rzecz obowiązkowa,1.0
+gamechanger,Corporate,przełom,1.0
