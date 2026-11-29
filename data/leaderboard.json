@@ -1,0 +1,286 @@
+{
+  "generated_at_utc": "2026-11-29 21:23 UTC",
+  "total_items_analyzed": 25,
+  "total_words_processed": 18346,
+  "outlets_ranking": [
+    {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 9511,
+      "ponglish_count": 3,
+      "weighted_score": 4.5,
+      "ponglish_density_per_1k": 0.47,
+      "top_offenses": [
+        {
+          "term": "feedback",
+          "count": 2,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        },
+        {
+          "term": "scroll",
+          "count": 1,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Mają ciepłe posady w korporacji i bumelują. „Unikam tylko roboty głupiej i niepotrzebnej. A że w efekcie zostaje niewiele, to tylko z korzyścią dla mnie”",
+        "url": "https://www.forbes.pl/praca/maja-dobra-pensje-i-nie-robia-nic-im-wieksza-korporacja-tym-wiecej-takich-mozliwosci/2sl6jpp",
+        "density": 0.93
+      },
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1467,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2889,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1788,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 4
+    },
+    {
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2691,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 5
+    }
+  ],
+  "authors_ranking": [
+    {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 9511,
+      "ponglish_count": 3,
+      "weighted_score": 4.5,
+      "ponglish_density_per_1k": 0.47,
+      "top_offenses": [
+        {
+          "term": "feedback",
+          "count": 2,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        },
+        {
+          "term": "scroll",
+          "count": 1,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Mają ciepłe posady w korporacji i bumelują. „Unikam tylko roboty głupiej i niepotrzebnej. A że w efekcie zostaje niewiele, to tylko z korzyścią dla mnie”",
+        "url": "https://www.forbes.pl/praca/maja-dobra-pensje-i-nie-robia-nic-im-wieksza-korporacja-tym-wiecej-takich-mozliwosci/2sl6jpp",
+        "density": 0.93
+      },
+      "rank": 1
+    },
+    {
+      "name": "Adrian Kuźmiuk",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 204,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Anna Cieślak-Wróblewska, Paweł Czuryło",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 1671,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
+      "name": "Bartosz Głąb",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 1349,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 4
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1467,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 5
+    },
+    {
+      "name": "Jacek Bombor",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 278,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 6
+    },
+    {
+      "name": "Kacper Komaiszko, PAP",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 497,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 7
+    },
+    {
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 803,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 8
+    },
+    {
+      "name": "Mikołaj Małecki",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 150,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 9
+    },
+    {
+      "name": "Nowa Trybuna Opolska (Redakcja)",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 624,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 10
+    },
+    {
+      "name": "Patrycja Mstowska",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 126,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 11
+    },
+    {
+      "name": "Robert Biskupski",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 247,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 12
+    },
+    {
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 886,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
+    },
+    {
+      "name": "ska",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 533,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 14
+    }
+  ]
+}
