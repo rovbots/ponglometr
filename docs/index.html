@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponglometr — Ranking Nadużywania Angielszczyzny</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <main class="max-w-5xl mx-auto px-4 py-10">
+    <header class="mb-8 border-b border-slate-800 pb-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-amber-400">PONGLOMETR</h1>
+          <p class="text-slate-400 mt-1">Socjologiczny indeks zagęszczenia pongliszu w polskich mediach i na YouTube</p>
+        </div>
+        <span id="meta-updated" class="text-xs bg-slate-900 border border-slate-700 px-3 py-1.5 rounded-full text-slate-300">
+          Ładowanie danych...
+        </span>
+      </div>
+      <div id="stats-bar" class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-6"></div>
+    </header>
+
+    <div class="flex gap-2 mb-6">
+      <button id="tab-outlets" onclick="switchTab('outlets')" class="px-4 py-2 rounded-lg font-semibold bg-amber-500 text-slate-950">
+        Media i Kanały
+      </button>
+      <button id="tab-authors" onclick="switchTab('authors')" class="px-4 py-2 rounded-lg font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">
+        Autorzy i Twórcy
+      </button>
+    </div>
+
+    <div class="overflow-x-auto bg-slate-900 border border-slate-800 rounded-xl shadow-lg">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-slate-800 text-xs uppercase text-slate-400 bg-slate-900/60">
+            <th class="py-3.5 px-4">#</th>
+            <th class="py-3.5 px-4">Podmiot</th>
+            <th class="py-3.5 px-4">Ponglish / 1000 słów</th>
+            <th class="py-3.5 px-4">Trafienia / Słowa</th>
+            <th class="py-3.5 px-4">Najczęstsze zapożyczenia (i polskie odpowiedniki)</th>
+          </tr>
+        </thead>
+        <tbody id="ranking-body" class="divide-y divide-slate-800 text-sm"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script>
+    let leaderboardData = null;
+    let currentTab = 'outlets';
+
+    async function loadData() {
+      const res = await fetch('https://raw.githubusercontent.com/rovbots/ponglometr/main/data/leaderboard.json');
+      leaderboardData = await res.json();
+
+      document.getElementById('meta-updated').textContent = `Aktualizacja: ${leaderboardData.generated_at_utc}`;
+      document.getElementById('stats-bar').innerHTML = `
+        <div class="bg-slate-900 border border-slate-800 p-4 rounded-lg">
+          <div class="text-xs text-slate-400">Przeanalizowane materiały</div>
+          <div class="text-2xl font-bold text-white mt-1">${leaderboardData.total_items_analyzed}</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 p-4 rounded-lg">
+          <div class="text-xs text-slate-400">Przetworzone słowa</div>
+          <div class="text-2xl font-bold text-white mt-1">${leaderboardData.total_words_processed.toLocaleString('pl-PL')}</div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 p-4 rounded-lg col-span-2 sm:col-span-1">
+          <div class="text-xs text-slate-400">Lider infamii</div>
+          <div class="text-lg font-bold text-amber-400 mt-1 truncate">${leaderboardData.outlets_ranking[0]?.name || '—'}</div>
+        </div>
+      `;
+      renderTable();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.getElementById('tab-outlets').className = tab === 'outlets'
+        ? 'px-4 py-2 rounded-lg font-semibold bg-amber-500 text-slate-950'
+        : 'px-4 py-2 rounded-lg font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700';
+      document.getElementById('tab-authors').className = tab === 'authors'
+        ? 'px-4 py-2 rounded-lg font-semibold bg-amber-500 text-slate-950'
+        : 'px-4 py-2 rounded-lg font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700';
+      renderTable();
+    }
+
+    function renderTable() {
+      if (!leaderboardData) return;
+      const rows = currentTab === 'outlets' ? leaderboardData.outlets_ranking : leaderboardData.authors_ranking;
+      const tbody = document.getElementById('ranking-body');
+
+      tbody.innerHTML = rows.map(row => {
+        const offenses = row.top_offenses.length
+          ? row.top_offenses.map(o => `<span class="inline-block bg-slate-800 border border-slate-700 rounded px-2 py-0.5 mr-1.5 mb-1 text-xs"><strong class="text-amber-300">${o.term}</strong> (${o.count}×) → <span class="text-emerald-400">${o.polish_equivalent || 'brak'}</span></span>`).join('')
+          : '<span class="text-slate-500 text-xs">Czysta polszczyzna</span>';
+
+        const sourceLink = row.worst_offense_source
+          ? `<a href="${row.worst_offense_source.url}" target="_blank" class="text-xs text-sky-400 hover:underline block mt-1">Przykład: ${row.worst_offense_source.title.slice(0, 65)}...</a>`
+          : '';
+
+        return `
+          <tr class="hover:bg-slate-800/40">
+            <td class="py-3.5 px-4 font-bold text-slate-400">${row.rank}</td>
+            <td class="py-3.5 px-4">
+              <div class="font-semibold text-white">${row.name}</div>
+              <div class="text-xs text-slate-400">${row.outlet} • ${row.items_analyzed} mat.</div>
+              ${sourceLink}
+            </td>
+            <td class="py-3.5 px-4 font-mono font-bold text-amber-400 text-base">${row.ponglish_density_per_1k.toFixed(2)}</td>
+            <td class="py-3.5 px-4 text-slate-300">${row.ponglish_count} / ${row.total_words.toLocaleString('pl-PL')}</td>
+            <td class="py-3.5 px-4">${offenses}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
