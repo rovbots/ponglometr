@@ -1,0 +1,78 @@
+{
+  "press_feeds": [
+    {
+      "name": "Gazeta Wyborcza",
+      "category": "National Press",
+      "url": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml"
+    },
+    {
+      "name": "Forbes Polska",
+      "category": "Business & Corporate",
+      "url": "https://www.forbes.pl/rss.xml"
+    },
+    {
+      "name": "Fakt",
+      "category": "Pop Culture & News",
+      "url": "https://fakt.pl/rss"
+    },
+    {
+      "name": "Serwis Samorządowy PAP",
+      "category": "Public Sector",
+      "url": "https://samorzad.pap.pl/rss.xml"
+    },
+    {
+      "name": "PAP MediaRoom",
+      "category": "PR & Releases",
+      "url": "https://pap-mediaroom.pl/rss"
+    },
+    {
+      "name": "Rzeczpospolita",
+      "category": "Business & Law",
+      "url": "https://www.rp.pl/rss_main"
+    },
+    {
+      "name": "Nowa Trybuna Opolska",
+      "category": "Regional Press",
+      "url": "https://nto.pl/rss/nowatrybunaopolska"
+    },
+    {
+      "name": "Kurier Poranny",
+      "category": "Regional Press",
+      "url": "https://poranny.pl/rss/kurierporanny"
+    },
+    {
+      "name": "Głos Wielkopolski",
+      "category": "Regional Press",
+      "url": "https://gloswielkopolski.pl/rss/glos"
+    },
+    {
+      "name": "Nasz Dziennik",
+      "category": "Commentary & Culture",
+      "url": "https://naszdziennik.pl/articles/rss"
+    }
+  ],
+  "youtube_channels": [
+    {
+      "name": "Kanał Zero",
+      "category": "Podcast & Commentary",
+      "video_ids": [
+        "REPLACE_WITH_VIDEO_ID_1",
+        "REPLACE_WITH_VIDEO_ID_2"
+      ]
+    },
+    {
+      "name": "7 metrów pod ziemią",
+      "category": "Interviews",
+      "video_ids": [
+        "REPLACE_WITH_VIDEO_ID_3"
+      ]
+    },
+    {
+      "name": "Przygody Przedsiębiorców",
+      "category": "Business & Startups",
+      "video_ids": [
+        "REPLACE_WITH_VIDEO_ID_4"
+      ]
+    }
+  ]
+}
