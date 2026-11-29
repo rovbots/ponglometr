@@ -19,24 +19,24 @@
     "url": "https://www.forbes.pl/praca/maja-dobra-pensje-i-nie-robia-nic-im-wieksza-korporacja-tym-wiecej-takich-mozliwosci/2sl6jpp",
     "total_words": 3223,
     "ponglish_count": 2,
-    "weighted_score": 3.0,
-    "ponglish_density_per_1k": 0.93,
+    "weighted_score": 2.3,
+    "ponglish_density_per_1k": 0.71,
     "matches": [
       {
         "token": "scrollowanie",
         "lemma": "scroll",
-        "match_type": "morphological_hybrid",
+        "match_type": "lexicon_exact",
         "category": "Hybrid",
-        "polish_equivalent": "sprawdź odpowiednik PL",
-        "weight": 1.5
+        "polish_equivalent": "przewijanie",
+        "weight": 1.3
       },
       {
         "token": "feedback",
         "lemma": "feedback",
-        "match_type": "morphological_hybrid",
-        "category": "Hybrid",
-        "polish_equivalent": "sprawdź odpowiednik PL",
-        "weight": 1.5
+        "match_type": "lexicon_exact",
+        "category": "Corporate",
+        "polish_equivalent": "informacja zwrotna",
+        "weight": 1.0
       }
     ]
   },
@@ -48,16 +48,16 @@
     "url": "https://www.forbes.pl/praca/korporacje-i-gra-o-wladze-dlaczego-szefowie-ulegaja-pochlebstwom/qsq65jy",
     "total_words": 1937,
     "ponglish_count": 1,
-    "weighted_score": 1.5,
-    "ponglish_density_per_1k": 0.77,
+    "weighted_score": 1.0,
+    "ponglish_density_per_1k": 0.52,
     "matches": [
       {
         "token": "feedback",
         "lemma": "feedback",
-        "match_type": "morphological_hybrid",
-        "category": "Hybrid",
-        "polish_equivalent": "sprawdź odpowiednik PL",
-        "weight": 1.5
+        "match_type": "lexicon_exact",
+        "category": "Corporate",
+        "polish_equivalent": "informacja zwrotna",
+        "weight": 1.0
       }
     ]
   },
@@ -68,10 +68,43 @@
     "title": "Bob Dylan skończył koncert przed czasem, bo widzowie wyciągnęli smartfony. Trend „no-phone” dociera już do Polski",
     "url": "https://www.forbes.pl/life/imprezy-bez-smartfona-bob-dylan-przerwal-koncert-bo-widzowie-wyciagneli-smartfony/mwjrxvf",
     "total_words": 1646,
-    "ponglish_count": 0,
-    "weighted_score": 0.0,
-    "ponglish_density_per_1k": 0.0,
-    "matches": []
+    "ponglish_count": 4,
+    "weighted_score": 4.0,
+    "ponglish_density_per_1k": 2.43,
+    "matches": [
+      {
+        "token": "Eventy",
+        "lemma": "event",
+        "match_type": "lexicon_lemma",
+        "category": "Media",
+        "polish_equivalent": "wydarzenie",
+        "weight": 1.0
+      },
+      {
+        "token": "event",
+        "lemma": "event",
+        "match_type": "lexicon_exact",
+        "category": "Media",
+        "polish_equivalent": "wydarzenie",
+        "weight": 1.0
+      },
+      {
+        "token": "Eventy",
+        "lemma": "event",
+        "match_type": "lexicon_lemma",
+        "category": "Media",
+        "polish_equivalent": "wydarzenie",
+        "weight": 1.0
+      },
+      {
+        "token": "eventami",
+        "lemma": "event",
+        "match_type": "lexicon_lemma",
+        "category": "Media",
+        "polish_equivalent": "wydarzenie",
+        "weight": 1.0
+      }
+    ]
   },
   {
     "source_type": "press",
@@ -84,6 +117,35 @@
     "weighted_score": 0.0,
     "ponglish_density_per_1k": 0.0,
     "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Fakt",
+    "author": "Fakt",
+    "title": "Wyciągnęły ją z galerii i brutalnie pobiły. 14-latka trafiła do szpitala. Policja apeluje o pomoc",
+    "url": "https://www.fakt.pl/wydarzenia/polska/brutalne-pobicie-14-latki-w-bydgoszczy-policja-szuka-swiadkow/rejhjjc",
+    "total_words": 341,
+    "ponglish_count": 2,
+    "weighted_score": 2.0,
+    "ponglish_density_per_1k": 5.87,
+    "matches": [
+      {
+        "token": "Focus",
+        "lemma": "focus",
+        "match_type": "lexicon_exact",
+        "category": "Corporate",
+        "polish_equivalent": "skupienie / priorytet",
+        "weight": 1.0
+      },
+      {
+        "token": "Focus",
+        "lemma": "focus",
+        "match_type": "lexicon_exact",
+        "category": "Corporate",
+        "polish_equivalent": "skupienie / priorytet",
+        "weight": 1.0
+      }
+    ]
   },
   {
     "source_type": "press",
@@ -135,15 +197,96 @@
   },
   {
     "source_type": "press",
-    "outlet": "Fakt",
-    "author": "Fakt",
-    "title": "Dwa lisy wpadły w śmiertelną pułapkę. Na ratunek ruszyli strażacy z OSP",
-    "url": "https://www.fakt.pl/wydarzenia/polska/lisy-utknely-w-zbiorniku-w-klodawie-strazacy-uratowali-je-sprytnym-sposobem/wz7vxcv",
-    "total_words": 342,
+    "outlet": "Serwis Samorządowy PAP",
+    "author": "tbanasik",
+    "title": "Gniewino: Kino JO z propozycjami na grudzień",
+    "url": "https://samorzad.pap.pl/klub-samorzadowy/gniewino/kategoria/aktualnosci/gniewino-kino-jo-z-propozycjami-na-grudzien",
+    "total_words": 333,
     "ponglish_count": 0,
     "weighted_score": 0.0,
     "ponglish_density_per_1k": 0.0,
     "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Serwis Samorządowy PAP",
+    "author": "mprzybylski",
+    "title": "Prezydent nie podpisze ustawy, która wprowadza nowy próg podatkowy i nową stawkę",
+    "url": "https://samorzad.pap.pl/kategoria/aktualnosci/prezydent-nie-podpisze-ustawy-ktora-wprowadza-nowy-prog-podatkowy-i-nowa",
+    "total_words": 2902,
+    "ponglish_count": 0,
+    "weighted_score": 0.0,
+    "ponglish_density_per_1k": 0.0,
+    "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Serwis Samorządowy PAP",
+    "author": "mmastalerz",
+    "title": "Czy będzie jednolita wykładnia dla urzędów dot. transkrypcji aktów małżeństw jednopłciowych? RPO apeluje do MSWiA",
+    "url": "https://samorzad.pap.pl/kategoria/aktualnosci/czy-bedzie-jednolita-wykladnia-dla-urzedow-dot-transkrypcji-aktow-malzenstw",
+    "total_words": 1990,
+    "ponglish_count": 0,
+    "weighted_score": 0.0,
+    "ponglish_density_per_1k": 0.0,
+    "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Serwis Samorządowy PAP",
+    "author": "tbanasik",
+    "title": "Krotoszyn: Lutogniew zyskał zieloną strefę relaksu przy szkole",
+    "url": "https://samorzad.pap.pl/klub-samorzadowy/krotoszyn/kategoria/aktualnosci/krotoszyn-lutogniew-zyskal-zielona-strefe-relaksu",
+    "total_words": 367,
+    "ponglish_count": 0,
+    "weighted_score": 0.0,
+    "ponglish_density_per_1k": 0.0,
+    "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Serwis Samorządowy PAP",
+    "author": "tbanasik",
+    "title": "Miasto Świdnica: Ponad 116 kilometrów dróg ocenionych. Miasto przygotowuje kolejne inwestycje",
+    "url": "https://samorzad.pap.pl/klub-samorzadowy/miasto-swidnica/kategoria/aktualnosci/miasto-swidnica-ponad-116-kilometrow-drog",
+    "total_words": 1807,
+    "ponglish_count": 0,
+    "weighted_score": 0.0,
+    "ponglish_density_per_1k": 0.0,
+    "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Rzeczpospolita",
+    "author": "Robert Biskupski",
+    "title": "Międzynarodowe siły wkroczą do Strefy Gazy. Izrael wyraził zgodę",
+    "url": "https://www.rp.pl/konflikty-zbrojne/art45561071-miedzynarodowe-sily-wkrocza-do-strefy-gazy-izrael-wyrazil-zgode",
+    "total_words": 287,
+    "ponglish_count": 0,
+    "weighted_score": 0.0,
+    "ponglish_density_per_1k": 0.0,
+    "matches": []
+  },
+  {
+    "source_type": "press",
+    "outlet": "Rzeczpospolita",
+    "author": "Kacper Komaiszko, PAP",
+    "title": "Wstępne wyniki wyborów w Hiszpanii. Prawicowa opozycyjna Partia Ludowa i Vox z większością",
+    "url": "https://www.rp.pl/polityka/art45560601-wstepne-wyniki-wyborow-w-hiszpanii-prawicowa-opozycyjna-partia-ludowa-i-vox-z-wiekszoscia",
+    "total_words": 509,
+    "ponglish_count": 1,
+    "weighted_score": 1.0,
+    "ponglish_density_per_1k": 1.96,
+    "matches": [
+      {
+        "token": "exit",
+        "lemma": "exit",
+        "match_type": "lexicon_exact",
+        "category": "Business",
+        "polish_equivalent": "wyjście z inwestycji",
+        "weight": 1.0
+      }
+    ]
   },
   {
     "source_type": "press",
@@ -163,19 +306,7 @@
     "author": "Robert Biskupski",
     "title": "Donald Trump rozmawiał z Karolem Nawrockim. Zapewnił, że Polska jest bezpieczna",
     "url": "https://www.rp.pl/polityka/art45561041-donald-trump-rozmawial-z-karolem-nawrockim-zapewnil-ze-polska-jest-bezpieczna",
-    "total_words": 247,
-    "ponglish_count": 0,
-    "weighted_score": 0.0,
-    "ponglish_density_per_1k": 0.0,
-    "matches": []
-  },
-  {
-    "source_type": "press",
-    "outlet": "Rzeczpospolita",
-    "author": "Kacper Komaiszko, PAP",
-    "title": "Wstępne wyniki wyborów w Hiszpanii. Prawicowa opozycyjna Partia Ludowa i Vox z większością",
-    "url": "https://www.rp.pl/polityka/art45560601-wstepne-wyniki-wyborow-w-hiszpanii-prawicowa-opozycyjna-partia-ludowa-i-vox-z-wiekszoscia",
-    "total_words": 497,
+    "total_words": 268,
     "ponglish_count": 0,
     "weighted_score": 0.0,
     "ponglish_density_per_1k": 0.0,
@@ -188,18 +319,6 @@
     "title": "Patrycja Mstowska: Wspólny rynek pracy wciąż pozostaje wyzwaniem",
     "url": "https://www.rp.pl/rzecz-o-prawie/art45530161-patrycja-mstowska-wspolny-rynek-pracy-wciaz-pozostaje-wyzwaniem",
     "total_words": 126,
-    "ponglish_count": 0,
-    "weighted_score": 0.0,
-    "ponglish_density_per_1k": 0.0,
-    "matches": []
-  },
-  {
-    "source_type": "press",
-    "outlet": "Rzeczpospolita",
-    "author": "Mikołaj Małecki",
-    "title": "Mikołaj Małecki: Strzały do zamachowca w granicach prawa",
-    "url": "https://www.rp.pl/rzecz-o-prawie/art45530131-mikolaj-malecki-strzaly-do-zamachowca-w-granicach-prawa",
-    "total_words": 150,
     "ponglish_count": 0,
     "weighted_score": 0.0,
     "ponglish_density_per_1k": 0.0,
