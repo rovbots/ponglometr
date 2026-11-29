@@ -78,3 +78,59 @@ czelendż,Phonetic,wyzwanie,1.2
 lifestyle,Lifestyle,styl życia,1.0
 must-have,Lifestyle,rzecz obowiązkowa,1.0
 gamechanger,Corporate,przełom,1.0
+geopolityka,Geopolitics,polityka międzynarodowa / układ sił,1.0
+gamechanger,Strategy,przełom / czynnik zmieniający reguły gry,1.2
+gejmcendżer,Phonetic,przełom / czynnik zmieniający reguły gry,1.3
+escalate,Geopolitics,eskalować / zaostrzać się,1.0
+eskalacja,Geopolitics,zaostrzenie konfliktu,1.0
+deeskalacja,Geopolitics,załagodzenie / wyciszenie napięcia,1.0
+proxy,Geopolitics,pośrednik / zastępczy,1.0
+wojna proxy,Geopolitics,konflikt zastępczy,1.2
+buffer,Geopolitics,bufor / strefa buforowa,1.0
+strefa buforowa,Geopolitics,obszar buforowy,1.0
+deterrence,Geopolitics,odstraszanie,1.0
+containment,Geopolitics,powstrzymywanie,1.0
+soft power,Geopolitics,miękka siła / wpływy kulturowe,1.0
+hard power,Geopolitics,twarda siła / potencjał militarny,1.0
+pivot,Strategy,zwrot strategiczny / zmiana kierunku,1.2
+piwot,Phonetic,zwrot strategiczny / zmiana kierunku,1.3
+spiwotować,Hybrid,dokonać zwrotu strategicznego,1.5
+trade-off,Strategy,kompromis / koszt alternatywny,1.2
+tradeoff,Strategy,kompromis / koszt alternatywny,1.2
+win-win,Business,obopólna korzyść,1.1
+zero-sum,Strategy,gra o sumie zerowej,1.0
+leverage,Business,dźwignia / przewaga negocjacyjna,1.1
+lewary,Hybrid,dźwignie / narzędzia nacisku,1.3
+supply chain,Business,łańcuch dostaw,1.0
+disruption,Business,zakłócenie / rewolucyjna zmiana,1.2
+disruptować,Hybrid,zaburzać rynek / zmieniać reguły gry,1.5
+resilience,Strategy,odporność / elastyczność,1.1
+rezylliance,Phonetic,odporność / elastyczność,1.2
+nearshoring,Business,przenoszenie produkcji bliżej kraju,1.1
+friendshoring,Geopolitics,lokowanie dostaw u sojuszników,1.2
+offshoring,Business,przenoszenie produkcji za granicę,1.0
+reshoring,Business,powrót produkcji do kraju,1.1
+decoupling,Geopolitics,odłączenie / rozdzielenie gospodarek,1.2
+derisking,Geopolitics,ograniczanie ryzyka,1.2
+compliance,Business,zgodność z przepisami,1.0
+due diligence,Business,badanie kondycji / wnikliwy audyt,1.1
+stakeholder,Business,interesariusz,1.0
+stakeholderzy,Hybrid,interesariusze,1.3
+shareholder,Business,akcjonariusz / udziałowiec,1.0
+capex,Business,wydatki inwestycyjne,1.1
+opex,Business,koszty operacyjne,1.1
+cashflow,Business,przepływy pieniężne,1.0
+cash flow,Business,przepływy pieniężne,1.0
+valuation,Business,wycena,1.0
+exit,Business,wyjście z inwestycji,1.0
+ipo,Business,pierwsza oferta publiczna,1.0
+m&a,Business,fuzje i przejęcia,1.0
+venture capital,Business,kapitał wysokiego ryzyka,1.0
+private equity,Business,fundusze private equity,1.0
+insight,Strategy,wniosek / spostrzeżenie,1.0
+insajty,Hybrid,wnioski / spostrzeżenia,1.3
+scenario planning,Strategy,planowanie scenariuszowe,1.1
+baseline,Strategy,punkt bazowy / linia bazowa,1.0
+tail risk,Business,ryzyko skrajne / zdarzenie skrajne,1.1
+black swan,Strategy,czarny łabędź / nieprzewidywalny wstrząs,1.1
+status quo,Geopolitics,obecny stan rzeczy,1.0
