@@ -52,27 +52,33 @@
     }
   ],
   "youtube_channels": [
+
     {
       "name": "Kanał Zero",
       "category": "Podcast & Commentary",
-      "video_ids": [
-        "REPLACE_WITH_VIDEO_ID_1",
-        "REPLACE_WITH_VIDEO_ID_2"
-      ]
+      "channel_id": "UCn5096126334567890"
     },
     {
       "name": "7 metrów pod ziemią",
       "category": "Interviews",
-      "video_ids": [
-        "REPLACE_WITH_VIDEO_ID_3"
-      ]
+      "channel_id": "UC_k024242424242424"
     },
     {
-      "name": "Przygody Przedsiębiorców",
-      "category": "Business & Startups",
-      "video_ids": [
-        "REPLACE_WITH_VIDEO_ID_4"
-      ]
+      "name": "Radoslaw Pyffel",
+      "category": "Geopolitics & Commentary",
+      "channel_id": "UC6rhJNPCTaFu41na8s0jetQ"
+    },
+    {
+      "name": "Puls Biznesu",
+      "category": "Business & Markets",
+      "channel_id": ""
+    },
+    {
+      "name": "Strategy&Future",
+      "category": "Geopolitics & Strategy",
+      "channel_id": "UC0mqeu8Sak0_vMJ2yzrGAWg"
     }
+
+    
   ]
 }
