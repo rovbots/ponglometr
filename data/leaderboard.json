@@ -1,93 +1,68 @@
 {
-  "generated_at_utc": "2026-11-29 22:12 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 25914,
+  "generated_at_utc": "2026-11-30 18:22 UTC",
+  "total_items_analyzed": 28,
+  "total_words_processed": 23835,
   "outlets_ranking": [
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1466,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 1.36,
-      "top_offenses": [
-        {
-          "term": "focus",
-          "count": 2,
-          "polish_equivalent": "skupienie / priorytet"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Wyciągnęły ją z galerii i brutalnie pobiły. 14-latka trafiła do szpitala. Policja apeluje o pomoc",
-        "url": "https://www.fakt.pl/wydarzenia/polska/brutalne-pobicie-14-latki-w-bydgoszczy-policja-szuka-swiadkow/rejhjjc",
-        "density": 5.87
-      },
-      "rank": 1
-    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9511,
-      "ponglish_count": 7,
-      "weighted_score": 7.3,
-      "ponglish_density_per_1k": 0.77,
+      "total_words": 9175,
+      "ponglish_count": 2,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.22,
       "top_offenses": [
         {
-          "term": "event",
-          "count": 4,
-          "polish_equivalent": "wydarzenie"
+          "term": "storytelling",
+          "count": 1,
+          "polish_equivalent": "snucie opowieści / narracja"
         },
         {
           "term": "feedback",
-          "count": 2,
-          "polish_equivalent": "informacja zwrotna"
-        },
-        {
-          "term": "scroll",
           "count": 1,
-          "polish_equivalent": "przewijanie"
+          "polish_equivalent": "informacja zwrotna"
         }
       ],
       "worst_offense_source": {
-        "title": "Bob Dylan skończył koncert przed czasem, bo widzowie wyciągnęli smartfony. Trend „no-phone” dociera już do Polski",
-        "url": "https://www.forbes.pl/life/imprezy-bez-smartfona-bob-dylan-przerwal-koncert-bo-widzowie-wyciagneli-smartfony/mwjrxvf",
-        "density": 2.43
+        "title": "Twórcza energia, wspólnota i barefoot luxury. Oshom Bali – nietuzinkowy balijski koncept hotelarski",
+        "url": "https://www.forbes.pl/life/oshom-bali-redefiniuje-luksus-na-bali-tak-wyglada-swiadome-hedonistyczne-miejsce/3w8tkr7",
+        "density": 0.81
       },
-      "rank": 2
+      "rank": 1
     },
     {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2861,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.35,
-      "top_offenses": [
-        {
-          "term": "exit",
-          "count": 1,
-          "polish_equivalent": "wyjście z inwestycji"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Wstępne wyniki wyborów w Hiszpanii. Prawicowa opozycyjna Partia Ludowa i Vox z większością",
-        "url": "https://www.rp.pl/polityka/art45560601-wstepne-wyniki-wyborow-w-hiszpanii-prawicowa-opozycyjna-partia-ludowa-i-vox-z-wiekszoscia",
-        "density": 1.96
-      },
-      "rank": 3
+      "total_words": 2456,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
     },
     {
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2889,
+      "total_words": 3477,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 1455,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -96,11 +71,11 @@
       "rank": 4
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1788,
+      "total_words": 2435,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -113,7 +88,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 7399,
+      "total_words": 4837,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -124,90 +99,65 @@
   ],
   "authors_ranking": [
     {
-      "name": "Kacper Komaiszko, PAP",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 509,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 1.96,
-      "top_offenses": [
-        {
-          "term": "exit",
-          "count": 1,
-          "polish_equivalent": "wyjście z inwestycji"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Wstępne wyniki wyborów w Hiszpanii. Prawicowa opozycyjna Partia Ludowa i Vox z większością",
-        "url": "https://www.rp.pl/polityka/art45560601-wstepne-wyniki-wyborow-w-hiszpanii-prawicowa-opozycyjna-partia-ludowa-i-vox-z-wiekszoscia",
-        "density": 1.96
-      },
-      "rank": 1
-    },
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1466,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 1.36,
-      "top_offenses": [
-        {
-          "term": "focus",
-          "count": 2,
-          "polish_equivalent": "skupienie / priorytet"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Wyciągnęły ją z galerii i brutalnie pobiły. 14-latka trafiła do szpitala. Policja apeluje o pomoc",
-        "url": "https://www.fakt.pl/wydarzenia/polska/brutalne-pobicie-14-latki-w-bydgoszczy-policja-szuka-swiadkow/rejhjjc",
-        "density": 5.87
-      },
-      "rank": 2
-    },
-    {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9511,
-      "ponglish_count": 7,
-      "weighted_score": 7.3,
-      "ponglish_density_per_1k": 0.77,
+      "total_words": 9175,
+      "ponglish_count": 2,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.22,
       "top_offenses": [
         {
-          "term": "event",
-          "count": 4,
-          "polish_equivalent": "wydarzenie"
+          "term": "storytelling",
+          "count": 1,
+          "polish_equivalent": "snucie opowieści / narracja"
         },
         {
           "term": "feedback",
-          "count": 2,
-          "polish_equivalent": "informacja zwrotna"
-        },
-        {
-          "term": "scroll",
           "count": 1,
-          "polish_equivalent": "przewijanie"
+          "polish_equivalent": "informacja zwrotna"
         }
       ],
       "worst_offense_source": {
-        "title": "Bob Dylan skończył koncert przed czasem, bo widzowie wyciągnęli smartfony. Trend „no-phone” dociera już do Polski",
-        "url": "https://www.forbes.pl/life/imprezy-bez-smartfona-bob-dylan-przerwal-koncert-bo-widzowie-wyciagneli-smartfony/mwjrxvf",
-        "density": 2.43
+        "title": "Twórcza energia, wspólnota i barefoot luxury. Oshom Bali – nietuzinkowy balijski koncept hotelarski",
+        "url": "https://www.forbes.pl/life/oshom-bali-redefiniuje-luksus-na-bali-tak-wyglada-swiadome-hedonistyczne-miejsce/3w8tkr7",
+        "density": 0.81
       },
+      "rank": 1
+    },
+    {
+      "name": "Ada Michalak",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 400,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Agnieszka Jasińska",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 820,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 3
     },
     {
-      "name": "Adrian Kuźmiuk",
-      "outlet": "Kurier Poranny",
+      "name": "Agnieszka Kazimierczuk",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 204,
+      "total_words": 158,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -216,11 +166,11 @@
       "rank": 4
     },
     {
-      "name": "Anna Cieślak-Wróblewska, Paweł Czuryło",
-      "outlet": "Rzeczpospolita",
+      "name": "Dariusz Matyjaszczyk",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1671,
+      "items_analyzed": 2,
+      "total_words": 800,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -229,11 +179,11 @@
       "rank": 5
     },
     {
-      "name": "Bartosz Głąb",
-      "outlet": "Kurier Poranny",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1349,
+      "items_analyzed": 5,
+      "total_words": 2456,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -242,11 +192,11 @@
       "rank": 6
     },
     {
-      "name": "Jacek Bombor",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Iwona Trusewicz",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 278,
+      "total_words": 401,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -259,7 +209,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 803,
+      "total_words": 802,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -268,11 +218,11 @@
       "rank": 8
     },
     {
-      "name": "Nowa Trybuna Opolska (Redakcja)",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Michał Ziemiak",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 624,
+      "items_analyzed": 1,
+      "total_words": 1363,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -281,11 +231,11 @@
       "rank": 9
     },
     {
-      "name": "Patrycja Mstowska",
-      "outlet": "Rzeczpospolita",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 126,
+      "total_words": 288,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -294,11 +244,11 @@
       "rank": 10
     },
     {
-      "name": "Robert Biskupski",
+      "name": "Paweł Czuryło",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 555,
+      "items_analyzed": 1,
+      "total_words": 113,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -307,11 +257,11 @@
       "rank": 11
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Paweł Stachnik",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 886,
+      "items_analyzed": 1,
+      "total_words": 1875,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -320,11 +270,11 @@
       "rank": 12
     },
     {
-      "name": "mmastalerz",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1990,
+      "total_words": 347,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -333,43 +283,17 @@
       "rank": 13
     },
     {
-      "name": "mprzybylski",
+      "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 2902,
+      "items_analyzed": 5,
+      "total_words": 4837,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 14
-    },
-    {
-      "name": "ska",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 533,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 15
-    },
-    {
-      "name": "tbanasik",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 2507,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 16
     }
   ]
 }
