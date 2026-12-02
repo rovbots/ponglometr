@@ -1,33 +1,38 @@
 {
-  "generated_at_utc": "2026-11-30 18:22 UTC",
-  "total_items_analyzed": 28,
-  "total_words_processed": 23835,
+  "generated_at_utc": "2026-12-02 01:12 UTC",
+  "total_items_analyzed": 30,
+  "total_words_processed": 24838,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9175,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 0.22,
+      "total_words": 11346,
+      "ponglish_count": 4,
+      "weighted_score": 4.3,
+      "ponglish_density_per_1k": 0.38,
       "top_offenses": [
         {
-          "term": "storytelling",
-          "count": 1,
-          "polish_equivalent": "snucie opowieści / narracja"
+          "term": "research",
+          "count": 2,
+          "polish_equivalent": "analiza / badanie"
         },
         {
-          "term": "feedback",
+          "term": "eskalacj",
           "count": 1,
-          "polish_equivalent": "informacja zwrotna"
+          "polish_equivalent": "zaostrzenie konfliktu"
+        },
+        {
+          "term": "piwot",
+          "count": 1,
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
         }
       ],
       "worst_offense_source": {
-        "title": "Twórcza energia, wspólnota i barefoot luxury. Oshom Bali – nietuzinkowy balijski koncept hotelarski",
-        "url": "https://www.forbes.pl/life/oshom-bali-redefiniuje-luksus-na-bali-tak-wyglada-swiadome-hedonistyczne-miejsce/3w8tkr7",
-        "density": 0.81
+        "title": "W Europie narasta bunt przeciw rosnącym kosztom życia. Czy protesty wywrócą w UE polityczną szachownicę? [ANALIZA]",
+        "url": "https://www.forbes.pl/life/wydarzenia/wybory-w-hiszpanii-za-chwile-francja-polska-i-wlochy-protesty-wywroca-szachownice/00rhes7",
+        "density": 0.6
       },
       "rank": 1
     },
@@ -36,7 +41,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2456,
+      "total_words": 2474,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -49,7 +54,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3477,
+      "total_words": 1748,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -61,8 +66,8 @@
       "name": "Nowa Trybuna Opolska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1455,
+      "items_analyzed": 5,
+      "total_words": 2211,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -75,7 +80,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2435,
+      "total_words": 2659,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -88,7 +93,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4837,
+      "total_words": 4400,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -103,26 +108,31 @@
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9175,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 0.22,
+      "total_words": 11346,
+      "ponglish_count": 4,
+      "weighted_score": 4.3,
+      "ponglish_density_per_1k": 0.38,
       "top_offenses": [
         {
-          "term": "storytelling",
-          "count": 1,
-          "polish_equivalent": "snucie opowieści / narracja"
+          "term": "research",
+          "count": 2,
+          "polish_equivalent": "analiza / badanie"
         },
         {
-          "term": "feedback",
+          "term": "eskalacj",
           "count": 1,
-          "polish_equivalent": "informacja zwrotna"
+          "polish_equivalent": "zaostrzenie konfliktu"
+        },
+        {
+          "term": "piwot",
+          "count": 1,
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
         }
       ],
       "worst_offense_source": {
-        "title": "Twórcza energia, wspólnota i barefoot luxury. Oshom Bali – nietuzinkowy balijski koncept hotelarski",
-        "url": "https://www.forbes.pl/life/oshom-bali-redefiniuje-luksus-na-bali-tak-wyglada-swiadome-hedonistyczne-miejsce/3w8tkr7",
-        "density": 0.81
+        "title": "W Europie narasta bunt przeciw rosnącym kosztom życia. Czy protesty wywrócą w UE polityczną szachownicę? [ANALIZA]",
+        "url": "https://www.forbes.pl/life/wydarzenia/wybory-w-hiszpanii-za-chwile-francja-polska-i-wlochy-protesty-wywroca-szachownice/00rhes7",
+        "density": 0.6
       },
       "rank": 1
     },
@@ -130,8 +140,8 @@
       "name": "Ada Michalak",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 400,
+      "items_analyzed": 2,
+      "total_words": 994,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -140,11 +150,11 @@
       "rank": 2
     },
     {
-      "name": "Agnieszka Jasińska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Alicja Podskoczy",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 820,
+      "total_words": 1156,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -153,11 +163,11 @@
       "rank": 3
     },
     {
-      "name": "Agnieszka Kazimierczuk",
-      "outlet": "Rzeczpospolita",
+      "name": "Dariusz Matyjaszczyk",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 158,
+      "total_words": 614,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -166,11 +176,11 @@
       "rank": 4
     },
     {
-      "name": "Dariusz Matyjaszczyk",
-      "outlet": "Kurier Poranny",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 800,
+      "items_analyzed": 5,
+      "total_words": 2474,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -179,11 +189,11 @@
       "rank": 5
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Filip Frydrykiewicz",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2456,
+      "items_analyzed": 2,
+      "total_words": 509,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -192,11 +202,11 @@
       "rank": 6
     },
     {
-      "name": "Iwona Trusewicz",
-      "outlet": "Rzeczpospolita",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 401,
+      "items_analyzed": 2,
+      "total_words": 804,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -205,11 +215,11 @@
       "rank": 7
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
+      "name": "Małgorzata Czuba-Skarzyńska",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 802,
+      "total_words": 460,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -218,11 +228,11 @@
       "rank": 8
     },
     {
-      "name": "Michał Ziemiak",
-      "outlet": "Rzeczpospolita",
+      "name": "TOM",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1363,
+      "total_words": 374,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -231,11 +241,11 @@
       "rank": 9
     },
     {
-      "name": "Mirosław Dragon",
+      "name": "Wr&oacute;żka Expiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 288,
+      "total_words": 349,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -244,11 +254,11 @@
       "rank": 10
     },
     {
-      "name": "Paweł Czuryło",
-      "outlet": "Rzeczpospolita",
+      "name": "adek",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 113,
+      "total_words": 795,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -257,11 +267,11 @@
       "rank": 11
     },
     {
-      "name": "Paweł Stachnik",
+      "name": "dd",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1875,
+      "total_words": 100,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -270,11 +280,11 @@
       "rank": 12
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "mprzybylski",
+      "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 347,
+      "total_words": 2410,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -286,14 +296,27 @@
       "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 4837,
+      "items_analyzed": 4,
+      "total_words": 1990,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 14
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 463,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 15
     }
   ]
 }
