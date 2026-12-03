@@ -1,38 +1,28 @@
 {
-  "generated_at_utc": "2026-12-02 01:12 UTC",
+  "generated_at_utc": "2026-12-03 06:14 UTC",
   "total_items_analyzed": 30,
-  "total_words_processed": 24838,
+  "total_words_processed": 29380,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 11346,
-      "ponglish_count": 4,
-      "weighted_score": 4.3,
-      "ponglish_density_per_1k": 0.38,
+      "total_words": 11651,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.09,
       "top_offenses": [
         {
-          "term": "research",
-          "count": 2,
-          "polish_equivalent": "analiza / badanie"
-        },
-        {
-          "term": "eskalacj",
+          "term": "feedback",
           "count": 1,
-          "polish_equivalent": "zaostrzenie konfliktu"
-        },
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+          "polish_equivalent": "informacja zwrotna"
         }
       ],
       "worst_offense_source": {
-        "title": "W Europie narasta bunt przeciw rosnącym kosztom życia. Czy protesty wywrócą w UE polityczną szachownicę? [ANALIZA]",
-        "url": "https://www.forbes.pl/life/wydarzenia/wybory-w-hiszpanii-za-chwile-francja-polska-i-wlochy-protesty-wywroca-szachownice/00rhes7",
-        "density": 0.6
+        "title": "„Najlepsza szefowa świata”, czyli nieznośna lekkość wazeliny w korporacjach. Psycholożka biznesu: „To optymalizacja wysiłku przy minimalizacji ryzyka”",
+        "url": "https://www.forbes.pl/praca/korporacje-i-gra-o-wladze-dlaczego-szefowie-ulegaja-pochlebstwom/qsq65jy",
+        "density": 0.52
       },
       "rank": 1
     },
@@ -41,7 +31,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2474,
+      "total_words": 1814,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -54,7 +44,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1748,
+      "total_words": 1746,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -67,7 +57,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2211,
+      "total_words": 1895,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -80,7 +70,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2659,
+      "total_words": 2471,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -93,7 +83,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4400,
+      "total_words": 9803,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -108,59 +98,36 @@
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 11346,
-      "ponglish_count": 4,
-      "weighted_score": 4.3,
-      "ponglish_density_per_1k": 0.38,
+      "total_words": 11651,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.09,
       "top_offenses": [
         {
-          "term": "research",
-          "count": 2,
-          "polish_equivalent": "analiza / badanie"
-        },
-        {
-          "term": "eskalacj",
+          "term": "feedback",
           "count": 1,
-          "polish_equivalent": "zaostrzenie konfliktu"
-        },
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+          "polish_equivalent": "informacja zwrotna"
         }
       ],
       "worst_offense_source": {
-        "title": "W Europie narasta bunt przeciw rosnącym kosztom życia. Czy protesty wywrócą w UE polityczną szachownicę? [ANALIZA]",
-        "url": "https://www.forbes.pl/life/wydarzenia/wybory-w-hiszpanii-za-chwile-francja-polska-i-wlochy-protesty-wywroca-szachownice/00rhes7",
-        "density": 0.6
+        "title": "„Najlepsza szefowa świata”, czyli nieznośna lekkość wazeliny w korporacjach. Psycholożka biznesu: „To optymalizacja wysiłku przy minimalizacji ryzyka”",
+        "url": "https://www.forbes.pl/praca/korporacje-i-gra-o-wladze-dlaczego-szefowie-ulegaja-pochlebstwom/qsq65jy",
+        "density": 0.52
       },
       "rank": 1
     },
     {
-      "name": "Ada Michalak",
+      "name": "Artur Bartkiewicz",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 994,
+      "total_words": 854,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 2
-    },
-    {
-      "name": "Alicja Podskoczy",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1156,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 3
     },
     {
       "name": "Dariusz Matyjaszczyk",
@@ -173,14 +140,27 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 4
+      "rank": 3
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2474,
+      "total_words": 1814,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 4
+    },
+    {
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 802,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -189,11 +169,11 @@
       "rank": 5
     },
     {
-      "name": "Filip Frydrykiewicz",
+      "name": "Mateusz Adamski",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 509,
+      "total_words": 818,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -202,11 +182,11 @@
       "rank": 6
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
+      "name": "Małgorzata Czuba-Skarzyńska",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 804,
+      "total_words": 460,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -215,11 +195,11 @@
       "rank": 7
     },
     {
-      "name": "Małgorzata Czuba-Skarzyńska",
-      "outlet": "Kurier Poranny",
+      "name": "Przemysław Malinowski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 460,
+      "items_analyzed": 1,
+      "total_words": 799,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -245,26 +225,13 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 349,
+      "total_words": 348,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 10
-    },
-    {
-      "name": "adek",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 795,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 11
     },
     {
       "name": "dd",
@@ -277,14 +244,27 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 12
+      "rank": 11
     },
     {
       "name": "mprzybylski",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 2410,
+      "total_words": 3254,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 12
+    },
+    {
+      "name": "mrozalska",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 6172,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -296,8 +276,8 @@
       "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 1990,
+      "items_analyzed": 1,
+      "total_words": 377,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -309,8 +289,8 @@
       "name": "wr&oacute;żka Ekspiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 463,
+      "items_analyzed": 2,
+      "total_words": 943,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
