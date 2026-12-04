@@ -1,76 +1,111 @@
 {
-  "generated_at_utc": "2026-12-03 06:14 UTC",
+  "generated_at_utc": "2026-12-04 14:20 UTC",
   "total_items_analyzed": 30,
-  "total_words_processed": 29380,
+  "total_words_processed": 27128,
   "outlets_ranking": [
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 11651,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.09,
-      "top_offenses": [
-        {
-          "term": "feedback",
-          "count": 1,
-          "polish_equivalent": "informacja zwrotna"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "„Najlepsza szefowa świata”, czyli nieznośna lekkość wazeliny w korporacjach. Psycholożka biznesu: „To optymalizacja wysiłku przy minimalizacji ryzyka”",
-        "url": "https://www.forbes.pl/praca/korporacje-i-gra-o-wladze-dlaczego-szefowie-ulegaja-pochlebstwom/qsq65jy",
-        "density": 0.52
-      },
-      "rank": 1
-    },
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1814,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
-    },
     {
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1746,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 3
+      "total_words": 2527,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.4,
+      "top_offenses": [
+        {
+          "term": "research",
+          "count": 1,
+          "polish_equivalent": "analiza / badanie"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Mikołajki w PRL-u i dziś. Wspomnienia wracają. Prezenty w butach czy pod poduszką?",
+        "url": "https://poranny.pl/mikolajki-w-prlu-i-dzis-wspomnienia-wracaja-prezenty-w-butach-czy-pod-poduszka/ar/c5-17105237",
+        "density": 1.14
+      },
+      "rank": 1
+    },
+    {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 8462,
+      "ponglish_count": 2,
+      "weighted_score": 2.3,
+      "ponglish_density_per_1k": 0.27,
+      "top_offenses": [
+        {
+          "term": "event",
+          "count": 1,
+          "polish_equivalent": "wydarzenie"
+        },
+        {
+          "term": "piwot",
+          "count": 1,
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Polska ma coraz silniejszą pozycję w europejskiej turystyce biznesowej. Prym wiedzie Kraków",
+        "url": "https://www.forbes.pl/biznes/boom-na-turystyke-biznesowa-w-polsce-prym-wiedzie-krakow/y8ejwnb",
+        "density": 0.71
+      },
+      "rank": 2
     },
     {
       "name": "Nowa Trybuna Opolska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1895,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 4
+      "total_words": 3938,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.25,
+      "top_offenses": [
+        {
+          "term": "research",
+          "count": 1,
+          "polish_equivalent": "analiza / badanie"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Mikołajki w PRL-u i dziś. Wspomnienia wracają. Prezenty w butach czy pod poduszką?",
+        "url": "https://nto.pl/mikolajki-w-prlu-i-dzis-wspomnienia-wracaja-prezenty-w-butach-czy-pod-poduszka/ar/c5-17105237",
+        "density": 1.14
+      },
+      "rank": 3
     },
     {
       "name": "Rzeczpospolita",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2471,
+      "total_words": 5484,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.18,
+      "top_offenses": [
+        {
+          "term": "event",
+          "count": 1,
+          "polish_equivalent": "wydarzenie"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "W Polsce odnaleziono unikatowe wydania Biblii. Odkrycie na strychu",
+        "url": "https://historia.rp.pl/historia-polski/art45586571-w-polsce-odnaleziono-unikatowe-wydania-biblii-odkrycie-na-strychu",
+        "density": 0.34
+      },
+      "rank": 4
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2082,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -83,7 +118,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9803,
+      "total_words": 4635,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -94,40 +129,78 @@
   ],
   "authors_ranking": [
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Magdalena Konczal",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 11651,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.09,
+      "items_analyzed": 2,
+      "total_words": 1760,
+      "ponglish_count": 2,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 1.14,
       "top_offenses": [
         {
-          "term": "feedback",
-          "count": 1,
-          "polish_equivalent": "informacja zwrotna"
+          "term": "research",
+          "count": 2,
+          "polish_equivalent": "analiza / badanie"
         }
       ],
       "worst_offense_source": {
-        "title": "„Najlepsza szefowa świata”, czyli nieznośna lekkość wazeliny w korporacjach. Psycholożka biznesu: „To optymalizacja wysiłku przy minimalizacji ryzyka”",
-        "url": "https://www.forbes.pl/praca/korporacje-i-gra-o-wladze-dlaczego-szefowie-ulegaja-pochlebstwom/qsq65jy",
-        "density": 0.52
+        "title": "Mikołajki w PRL-u i dziś. Wspomnienia wracają. Prezenty w butach czy pod poduszką?",
+        "url": "https://nto.pl/mikolajki-w-prlu-i-dzis-wspomnienia-wracaja-prezenty-w-butach-czy-pod-poduszka/ar/c5-17105237",
+        "density": 1.14
       },
       "rank": 1
     },
     {
-      "name": "Artur Bartkiewicz",
+      "name": "Dariusz Ciepiela",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 854,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
+      "items_analyzed": 1,
+      "total_words": 2984,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.34,
+      "top_offenses": [
+        {
+          "term": "event",
+          "count": 1,
+          "polish_equivalent": "wydarzenie"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "W Polsce odnaleziono unikatowe wydania Biblii. Odkrycie na strychu",
+        "url": "https://historia.rp.pl/historia-polski/art45586571-w-polsce-odnaleziono-unikatowe-wydania-biblii-odkrycie-na-strychu",
+        "density": 0.34
+      },
       "rank": 2
+    },
+    {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 8462,
+      "ponglish_count": 2,
+      "weighted_score": 2.3,
+      "ponglish_density_per_1k": 0.27,
+      "top_offenses": [
+        {
+          "term": "event",
+          "count": 1,
+          "polish_equivalent": "wydarzenie"
+        },
+        {
+          "term": "piwot",
+          "count": 1,
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Polska ma coraz silniejszą pozycję w europejskiej turystyce biznesowej. Prym wiedzie Kraków",
+        "url": "https://www.forbes.pl/biznes/boom-na-turystyke-biznesowa-w-polsce-prym-wiedzie-krakow/y8ejwnb",
+        "density": 0.71
+      },
+      "rank": 3
     },
     {
       "name": "Dariusz Matyjaszczyk",
@@ -140,27 +213,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 3
-    },
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1814,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 4
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
-      "outlet": "Kurier Poranny",
+      "name": "Dorota Gajos-Kaniewska",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 802,
+      "items_analyzed": 1,
+      "total_words": 662,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -169,11 +229,11 @@
       "rank": 5
     },
     {
-      "name": "Mateusz Adamski",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 818,
+      "items_analyzed": 5,
+      "total_words": 2082,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -182,11 +242,11 @@
       "rank": 6
     },
     {
-      "name": "Małgorzata Czuba-Skarzyńska",
-      "outlet": "Kurier Poranny",
+      "name": "Izabela Popko",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 460,
+      "items_analyzed": 1,
+      "total_words": 534,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -195,11 +255,11 @@
       "rank": 7
     },
     {
-      "name": "Przemysław Malinowski",
-      "outlet": "Rzeczpospolita",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 799,
+      "items_analyzed": 2,
+      "total_words": 803,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -208,11 +268,11 @@
       "rank": 8
     },
     {
-      "name": "TOM",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Małgorzata Czuba-Skarzyńska",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 374,
+      "total_words": 230,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -221,11 +281,11 @@
       "rank": 9
     },
     {
-      "name": "Wr&oacute;żka Expiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Małgorzata Krzystała",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 348,
+      "total_words": 334,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -234,11 +294,11 @@
       "rank": 10
     },
     {
-      "name": "dd",
-      "outlet": "Kurier Poranny",
+      "name": "Nowa Trybuna Opolska (Redakcja)",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 100,
+      "total_words": 207,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -247,11 +307,11 @@
       "rank": 11
     },
     {
-      "name": "mprzybylski",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "OPO",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 3254,
+      "total_words": 2023,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -260,11 +320,11 @@
       "rank": 12
     },
     {
-      "name": "mrozalska",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 6172,
+      "items_analyzed": 1,
+      "total_words": 473,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -273,11 +333,11 @@
       "rank": 13
     },
     {
-      "name": "tbanasik",
+      "name": "mrozalska",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 377,
+      "items_analyzed": 2,
+      "total_words": 2874,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -286,17 +346,43 @@
       "rank": 14
     },
     {
-      "name": "wr&oacute;żka Ekspiria",
+      "name": "redpp",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 943,
+      "items_analyzed": 1,
+      "total_words": 355,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 15
+    },
+    {
+      "name": "rp.pl",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 970,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 16
+    },
+    {
+      "name": "tbanasik",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 1761,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 17
     }
   ]
 }
