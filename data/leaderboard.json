@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-05 15:14 UTC",
-  "total_items_analyzed": 28,
-  "total_words_processed": 18640,
+  "generated_at_utc": "2026-12-06 15:14 UTC",
+  "total_items_analyzed": 30,
+  "total_words_processed": 18600,
   "outlets_ranking": [
     {
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2443,
+      "total_words": 2525,
       "ponglish_count": 1,
       "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.41,
+      "ponglish_density_per_1k": 0.4,
       "top_offenses": [
         {
           "term": "research",
@@ -27,24 +27,34 @@
       "rank": 1
     },
     {
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 3337,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.3,
+      "top_offenses": [
+        {
+          "term": "deeskalacj",
+          "count": 1,
+          "polish_equivalent": "załagodzenie / wyciszenie napięcia"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Sikorski mówi o strzelaniu do rakiet nad Ukrainą. Maciążek: Polska musi przejąć inicjatywę w wojnie informacyjnej",
+        "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45583861-sikorski-mowi-o-strzelaniu-do-rakiet-nad-ukraina-maciazek-polska-musi-przejac-inicjatywe-w-wojnie-informacyjnej",
+        "density": 1.11
+      },
+      "rank": 2
+    },
+    {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2782,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
-    },
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 5375,
+      "total_words": 2061,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -53,11 +63,11 @@
       "rank": 3
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1163,
+      "items_analyzed": 5,
+      "total_words": 5420,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -66,11 +76,11 @@
       "rank": 4
     },
     {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3995,
+      "total_words": 2375,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -117,24 +127,34 @@
       "rank": 1
     },
     {
-      "name": "Ada Michalak",
+      "name": "Piotr Maciążek",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 257,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
+      "total_words": 899,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 1.11,
+      "top_offenses": [
+        {
+          "term": "deeskalacj",
+          "count": 1,
+          "polish_equivalent": "załagodzenie / wyciszenie napięcia"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Sikorski mówi o strzelaniu do rakiet nad Ukrainą. Maciążek: Polska musi przejąć inicjatywę w wojnie informacyjnej",
+        "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45583861-sikorski-mowi-o-strzelaniu-do-rakiet-nad-ukraina-maciazek-polska-musi-przejac-inicjatywe-w-wojnie-informacyjnej",
+        "density": 1.11
+      },
       "rank": 2
     },
     {
-      "name": "Adam Pantak",
+      "name": "Agnieszka Kazimierczuk",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 898,
+      "total_words": 310,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -160,7 +180,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2782,
+      "total_words": 2061,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -173,7 +193,7 @@
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5375,
+      "total_words": 5420,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -182,11 +202,11 @@
       "rank": 6
     },
     {
-      "name": "Grzegorz Cygonik",
+      "name": "Jan Skoumal",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 606,
+      "total_words": 494,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -195,11 +215,11 @@
       "rank": 7
     },
     {
-      "name": "Jan Skoumal",
-      "outlet": "Rzeczpospolita",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 208,
+      "items_analyzed": 2,
+      "total_words": 884,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -208,11 +228,11 @@
       "rank": 8
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
-      "outlet": "Kurier Poranny",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 802,
+      "total_words": 1245,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -221,11 +241,11 @@
       "rank": 9
     },
     {
-      "name": "Michal Jackowski, Kinga Kozłowska-Witek",
+      "name": "Robert Biskupski",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 2026,
+      "total_words": 344,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -234,11 +254,11 @@
       "rank": 10
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Robert Harasim",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 770,
+      "items_analyzed": 1,
+      "total_words": 1290,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -247,17 +267,43 @@
       "rank": 11
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
+      "name": "Sławomir Draguła",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 393,
+      "total_words": 241,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 12
+    },
+    {
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 592,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
+    },
+    {
+      "name": "Wr&oacute;żka Expiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 297,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 14
     },
     {
       "name": "ma",
@@ -270,7 +316,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 15
     },
     {
       "name": "tbanasik",
@@ -283,7 +329,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 16
     }
   ]
 }
