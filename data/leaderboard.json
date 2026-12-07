@@ -1,60 +1,60 @@
 {
-  "generated_at_utc": "2026-12-06 15:14 UTC",
+  "generated_at_utc": "2026-12-07 18:28 UTC",
   "total_items_analyzed": 30,
-  "total_words_processed": 18600,
+  "total_words_processed": 19161,
   "outlets_ranking": [
     {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2525,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.4,
+      "total_words": 8034,
+      "ponglish_count": 3,
+      "weighted_score": 3.3,
+      "ponglish_density_per_1k": 0.41,
       "top_offenses": [
         {
-          "term": "research",
+          "term": "piwot",
           "count": 1,
-          "polish_equivalent": "analiza / badanie"
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+        },
+        {
+          "term": "reach",
+          "count": 1,
+          "polish_equivalent": "zasięg"
+        },
+        {
+          "term": "call",
+          "count": 1,
+          "polish_equivalent": "rozmowa / spotkanie online"
         }
       ],
       "worst_offense_source": {
-        "title": "Mikołajki w PRL-u i dziś. Wspomnienia wracają. Prezenty w butach czy pod poduszką?",
-        "url": "https://poranny.pl/mikolajki-w-prlu-i-dzis-wspomnienia-wracaja-prezenty-w-butach-czy-pod-poduszka/ar/c5-17105237",
-        "density": 1.14
+        "title": "Ma 50 pracowników i wycenę 8 mld zł. Polski start-up w 10 miesięcy został podwójnym jednorożcem. „Budujemy najbardziej ambitny produkt AI na rynku”",
+        "url": "https://www.forbes.pl/biznes/polski-start-up-w-10-miesiecy-zostal-podwojnym-jednorozcem-jest-warty-8-mld-zl/1z0k0rw",
+        "density": 0.99
       },
       "rank": 1
-    },
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 3337,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.3,
-      "top_offenses": [
-        {
-          "term": "deeskalacj",
-          "count": 1,
-          "polish_equivalent": "załagodzenie / wyciszenie napięcia"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Sikorski mówi o strzelaniu do rakiet nad Ukrainą. Maciążek: Polska musi przejąć inicjatywę w wojnie informacyjnej",
-        "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45583861-sikorski-mowi-o-strzelaniu-do-rakiet-nad-ukraina-maciazek-polska-musi-przejac-inicjatywe-w-wojnie-informacyjnej",
-        "density": 1.11
-      },
-      "rank": 2
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2061,
+      "total_words": 1619,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2430,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -63,11 +63,11 @@
       "rank": 3
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5420,
+      "total_words": 2187,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -76,11 +76,11 @@
       "rank": 4
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2375,
+      "total_words": 2009,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -104,57 +104,57 @@
   ],
   "authors_ranking": [
     {
-      "name": "Magdalena Konczal",
-      "outlet": "Kurier Poranny",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 880,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 1.14,
+      "items_analyzed": 5,
+      "total_words": 8034,
+      "ponglish_count": 3,
+      "weighted_score": 3.3,
+      "ponglish_density_per_1k": 0.41,
       "top_offenses": [
         {
-          "term": "research",
+          "term": "piwot",
           "count": 1,
-          "polish_equivalent": "analiza / badanie"
+          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
+        },
+        {
+          "term": "reach",
+          "count": 1,
+          "polish_equivalent": "zasięg"
+        },
+        {
+          "term": "call",
+          "count": 1,
+          "polish_equivalent": "rozmowa / spotkanie online"
         }
       ],
       "worst_offense_source": {
-        "title": "Mikołajki w PRL-u i dziś. Wspomnienia wracają. Prezenty w butach czy pod poduszką?",
-        "url": "https://poranny.pl/mikolajki-w-prlu-i-dzis-wspomnienia-wracaja-prezenty-w-butach-czy-pod-poduszka/ar/c5-17105237",
-        "density": 1.14
+        "title": "Ma 50 pracowników i wycenę 8 mld zł. Polski start-up w 10 miesięcy został podwójnym jednorożcem. „Budujemy najbardziej ambitny produkt AI na rynku”",
+        "url": "https://www.forbes.pl/biznes/polski-start-up-w-10-miesiecy-zostal-podwojnym-jednorozcem-jest-warty-8-mld-zl/1z0k0rw",
+        "density": 0.99
       },
       "rank": 1
     },
     {
-      "name": "Piotr Maciążek",
+      "name": "Ada Michalak, PAP",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 899,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 1.11,
-      "top_offenses": [
-        {
-          "term": "deeskalacj",
-          "count": 1,
-          "polish_equivalent": "załagodzenie / wyciszenie napięcia"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Sikorski mówi o strzelaniu do rakiet nad Ukrainą. Maciążek: Polska musi przejąć inicjatywę w wojnie informacyjnej",
-        "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45583861-sikorski-mowi-o-strzelaniu-do-rakiet-nad-ukraina-maciazek-polska-musi-przejac-inicjatywe-w-wojnie-informacyjnej",
-        "density": 1.11
-      },
+      "total_words": 630,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 2
     },
     {
-      "name": "Agnieszka Kazimierczuk",
-      "outlet": "Rzeczpospolita",
+      "name": "Agnieszka Aulich",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 310,
+      "items_analyzed": 2,
+      "total_words": 928,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -163,11 +163,11 @@
       "rank": 3
     },
     {
-      "name": "Dariusz Matyjaszczyk",
+      "name": "Anna Rokicka-Żuk",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 614,
+      "items_analyzed": 2,
+      "total_words": 1822,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -176,11 +176,11 @@
       "rank": 4
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Artur Bartkiewicz",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2061,
+      "items_analyzed": 1,
+      "total_words": 495,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -189,11 +189,11 @@
       "rank": 5
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5420,
+      "total_words": 1619,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -202,11 +202,11 @@
       "rank": 6
     },
     {
-      "name": "Jan Skoumal",
+      "name": "Jakub Czermiński",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 494,
+      "total_words": 506,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -215,11 +215,11 @@
       "rank": 7
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
+      "name": "Katarzyna Bil",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 884,
+      "items_analyzed": 1,
+      "total_words": 169,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -228,11 +228,11 @@
       "rank": 8
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 1245,
+      "total_words": 886,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -241,11 +241,11 @@
       "rank": 9
     },
     {
-      "name": "Robert Biskupski",
+      "name": "Mateusz Adamski",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 344,
+      "total_words": 333,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -254,11 +254,11 @@
       "rank": 10
     },
     {
-      "name": "Robert Harasim",
+      "name": "Paweł Kapusta",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1290,
+      "total_words": 45,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -267,11 +267,11 @@
       "rank": 11
     },
     {
-      "name": "Sławomir Draguła",
+      "name": "Rim",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 241,
+      "total_words": 133,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -284,7 +284,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 592,
+      "total_words": 374,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -297,26 +297,13 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 297,
+      "total_words": 305,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 14
-    },
-    {
-      "name": "ma",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 147,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 15
     },
     {
       "name": "tbanasik",
@@ -329,7 +316,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 16
+      "rank": 15
     }
   ]
 }
