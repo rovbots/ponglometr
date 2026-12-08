@@ -1,47 +1,27 @@
 {
-  "generated_at_utc": "2026-12-07 18:28 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 19161,
+  "generated_at_utc": "2026-12-08 17:40 UTC",
+  "total_items_analyzed": 25,
+  "total_words_processed": 14591,
   "outlets_ranking": [
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 8034,
-      "ponglish_count": 3,
-      "weighted_score": 3.3,
-      "ponglish_density_per_1k": 0.41,
-      "top_offenses": [
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
-        },
-        {
-          "term": "reach",
-          "count": 1,
-          "polish_equivalent": "zasięg"
-        },
-        {
-          "term": "call",
-          "count": 1,
-          "polish_equivalent": "rozmowa / spotkanie online"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Ma 50 pracowników i wycenę 8 mld zł. Polski start-up w 10 miesięcy został podwójnym jednorożcem. „Budujemy najbardziej ambitny produkt AI na rynku”",
-        "url": "https://www.forbes.pl/biznes/polski-start-up-w-10-miesiecy-zostal-podwojnym-jednorozcem-jest-warty-8-mld-zl/1z0k0rw",
-        "density": 0.99
-      },
-      "rank": 1
-    },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1619,
+      "total_words": 1504,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 1
+    },
+    {
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 3039,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -50,11 +30,11 @@
       "rank": 2
     },
     {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2430,
+      "total_words": 2414,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -63,11 +43,11 @@
       "rank": 3
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2187,
+      "total_words": 3007,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -76,72 +56,39 @@
       "rank": 4
     },
     {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
+      "name": "Serwis Samorządowy PAP",
+      "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2009,
+      "total_words": 4627,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 5
-    },
+    }
+  ],
+  "authors_ranking": [
     {
-      "name": "Serwis Samorządowy PAP",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "Ada Michalak",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2882,
+      "items_analyzed": 1,
+      "total_words": 394,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 6
-    }
-  ],
-  "authors_ranking": [
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 8034,
-      "ponglish_count": 3,
-      "weighted_score": 3.3,
-      "ponglish_density_per_1k": 0.41,
-      "top_offenses": [
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
-        },
-        {
-          "term": "reach",
-          "count": 1,
-          "polish_equivalent": "zasięg"
-        },
-        {
-          "term": "call",
-          "count": 1,
-          "polish_equivalent": "rozmowa / spotkanie online"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Ma 50 pracowników i wycenę 8 mld zł. Polski start-up w 10 miesięcy został podwójnym jednorożcem. „Budujemy najbardziej ambitny produkt AI na rynku”",
-        "url": "https://www.forbes.pl/biznes/polski-start-up-w-10-miesiecy-zostal-podwojnym-jednorozcem-jest-warty-8-mld-zl/1z0k0rw",
-        "density": 0.99
-      },
       "rank": 1
     },
     {
-      "name": "Ada Michalak, PAP",
-      "outlet": "Rzeczpospolita",
+      "name": "Agnieszka Aulich",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 630,
+      "total_words": 464,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -150,11 +97,11 @@
       "rank": 2
     },
     {
-      "name": "Agnieszka Aulich",
-      "outlet": "Kurier Poranny",
+      "name": "Agnieszka Jasińska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 928,
+      "items_analyzed": 1,
+      "total_words": 820,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -166,8 +113,8 @@
       "name": "Anna Rokicka-Żuk",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 1822,
+      "items_analyzed": 1,
+      "total_words": 911,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -176,11 +123,11 @@
       "rank": 4
     },
     {
-      "name": "Artur Bartkiewicz",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 495,
+      "items_analyzed": 5,
+      "total_words": 1504,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -189,43 +136,17 @@
       "rank": 5
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Katarzyna Laszczak",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1619,
+      "items_analyzed": 2,
+      "total_words": 1556,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 6
-    },
-    {
-      "name": "Jakub Czermiński",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 506,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 7
-    },
-    {
-      "name": "Katarzyna Bil",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 169,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 8
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -238,14 +159,40 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 9
+      "rank": 7
     },
     {
-      "name": "Mateusz Adamski",
+      "name": "Michał Duszczyk",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 333,
+      "total_words": 626,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 8
+    },
+    {
+      "name": "Piotr Mazurkiewicz",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 913,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 9
+    },
+    {
+      "name": "Robert Traba",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 144,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -254,11 +201,11 @@
       "rank": 10
     },
     {
-      "name": "Paweł Kapusta",
+      "name": "Szczepan Mroczek",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 45,
+      "total_words": 930,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -267,11 +214,11 @@
       "rank": 11
     },
     {
-      "name": "Rim",
+      "name": "Sławomir Draguła",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 133,
+      "total_words": 223,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -297,7 +244,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 305,
+      "total_words": 219,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -306,17 +253,43 @@
       "rank": 14
     },
     {
-      "name": "tbanasik",
+      "name": "mprzybylski",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2882,
+      "items_analyzed": 1,
+      "total_words": 1292,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 15
+    },
+    {
+      "name": "mrozalska",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 1880,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 16
+    },
+    {
+      "name": "tbanasik",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 1455,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 17
     }
   ]
 }
