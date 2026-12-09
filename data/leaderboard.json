@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-08 17:40 UTC",
+  "generated_at_utc": "2026-12-09 19:57 UTC",
   "total_items_analyzed": 25,
-  "total_words_processed": 14591,
+  "total_words_processed": 22672,
   "outlets_ranking": [
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1504,
+      "total_words": 1642,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -21,7 +21,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3039,
+      "total_words": 2315,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -34,7 +34,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2414,
+      "total_words": 1913,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -47,7 +47,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3007,
+      "total_words": 3154,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -60,7 +60,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4627,
+      "total_words": 13648,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -70,19 +70,6 @@
     }
   ],
   "authors_ranking": [
-    {
-      "name": "Ada Michalak",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 394,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
     {
       "name": "Agnieszka Aulich",
       "outlet": "Kurier Poranny",
@@ -94,14 +81,27 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1642,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 2
     },
     {
-      "name": "Agnieszka Jasińska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Katarzyna Bil",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 820,
+      "total_words": 169,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -110,11 +110,11 @@
       "rank": 3
     },
     {
-      "name": "Anna Rokicka-Żuk",
+      "name": "Katarzyna Laszczak",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 911,
+      "total_words": 778,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -123,11 +123,11 @@
       "rank": 4
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1504,
+      "items_analyzed": 1,
+      "total_words": 500,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -136,11 +136,11 @@
       "rank": 5
     },
     {
-      "name": "Katarzyna Laszczak",
-      "outlet": "Kurier Poranny",
+      "name": "Materiał Partnera",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 1556,
+      "items_analyzed": 1,
+      "total_words": 655,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -149,11 +149,11 @@
       "rank": 6
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
+      "name": "Małgorzata Czuba-Skarzyńska",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 886,
+      "total_words": 808,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -162,11 +162,11 @@
       "rank": 7
     },
     {
-      "name": "Michał Duszczyk",
-      "outlet": "Rzeczpospolita",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 626,
+      "total_words": 417,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +175,11 @@
       "rank": 8
     },
     {
-      "name": "Piotr Mazurkiewicz",
+      "name": "Patronat „Rzeczpospolitej”",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 913,
+      "total_words": 298,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -188,11 +188,11 @@
       "rank": 9
     },
     {
-      "name": "Robert Traba",
+      "name": "Urszula Lesman",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 144,
+      "total_words": 370,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -201,11 +201,11 @@
       "rank": 10
     },
     {
-      "name": "Szczepan Mroczek",
-      "outlet": "Rzeczpospolita",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 930,
+      "total_words": 393,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -214,11 +214,11 @@
       "rank": 11
     },
     {
-      "name": "Sławomir Draguła",
+      "name": "Wr&oacute;żka Expiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 223,
+      "total_words": 217,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -227,11 +227,11 @@
       "rank": 12
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "mcelmer",
+      "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 374,
+      "total_words": 2100,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -240,11 +240,11 @@
       "rank": 13
     },
     {
-      "name": "Wr&oacute;żka Expiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "mmastalerz",
+      "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 219,
+      "total_words": 2842,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -253,11 +253,11 @@
       "rank": 14
     },
     {
-      "name": "mprzybylski",
+      "name": "morlowska123",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1292,
+      "items_analyzed": 2,
+      "total_words": 4174,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -266,11 +266,11 @@
       "rank": 15
     },
     {
-      "name": "mrozalska",
+      "name": "mprzybylski",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1880,
+      "total_words": 4532,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -279,17 +279,43 @@
       "rank": 16
     },
     {
-      "name": "tbanasik",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "rp.pl",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1455,
+      "items_analyzed": 1,
+      "total_words": 1312,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 17
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 482,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 18
+    },
+    {
+      "name": "Łukasz Majchrzyk",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 519,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 19
     }
   ]
 }
