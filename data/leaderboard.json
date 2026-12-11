@@ -1,107 +1,27 @@
 {
-  "generated_at_utc": "2026-12-10 21:58 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 14493,
+  "generated_at_utc": "2026-12-11 22:52 UTC",
+  "total_items_analyzed": 25,
+  "total_words_processed": 11980,
   "outlets_ranking": [
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1743,
+      "total_words": 1348,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 1
-    },
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 3270,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
     },
     {
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1534,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 3
-    },
-    {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1319,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 4
-    },
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2649,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 5
-    },
-    {
-      "name": "Serwis Samorządowy PAP",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 3978,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 6
-    }
-  ],
-  "authors_ranking": [
-    {
-      "name": "Bartosz Dudek, Deutsche Welle",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 636,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1743,
+      "total_words": 1943,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -110,11 +30,11 @@
       "rank": 2
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3270,
+      "total_words": 1911,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -123,17 +43,71 @@
       "rank": 3
     },
     {
-      "name": "Jacek Cieślak",
+      "name": "Rzeczpospolita",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 748,
+      "items_analyzed": 5,
+      "total_words": 2610,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 4
+    },
+    {
+      "name": "Serwis Samorządowy PAP",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 4168,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 5
+    }
+  ],
+  "authors_ranking": [
+    {
+      "name": "Ada Michalak, Agnieszka Kazimierczuk",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 1087,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 1
+    },
+    {
+      "name": "Agnieszka Kazimierczuk",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 960,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1348,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
     },
     {
       "name": "Katarzyna Bil",
@@ -146,6 +120,19 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
+      "rank": 4
+    },
+    {
+      "name": "Katarzyna Laszczak",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 1632,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 5
     },
     {
@@ -153,7 +140,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 884,
+      "total_words": 881,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -162,11 +149,11 @@
       "rank": 6
     },
     {
-      "name": "Mateusz Adamski",
-      "outlet": "Rzeczpospolita",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 569,
+      "total_words": 296,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +162,11 @@
       "rank": 7
     },
     {
-      "name": "Małgorzata Czuba-Skarzyńska",
-      "outlet": "Kurier Poranny",
+      "name": "Robert Przybylski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 404,
+      "total_words": 563,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -188,43 +175,17 @@
       "rank": 8
     },
     {
-      "name": "Michał Duszczyk",
-      "outlet": "Rzeczpospolita",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 696,
+      "items_analyzed": 2,
+      "total_words": 799,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 9
-    },
-    {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 857,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 10
-    },
-    {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 462,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 11
     },
     {
       "name": "dd",
@@ -237,33 +198,33 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 12
+      "rank": 10
     },
     {
-      "name": "morlowska123",
+      "name": "mcelmer",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 2324,
+      "total_words": 1402,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 11
     },
     {
       "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 4,
-      "total_words": 1654,
+      "total_words": 2766,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 12
     }
   ]
 }
