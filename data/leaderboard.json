@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-11 22:52 UTC",
+  "generated_at_utc": "2026-12-12 21:34 UTC",
   "total_items_analyzed": 25,
-  "total_words_processed": 11980,
+  "total_words_processed": 12477,
   "outlets_ranking": [
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1348,
+      "total_words": 1524,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -21,7 +21,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1943,
+      "total_words": 2138,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -34,7 +34,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1911,
+      "total_words": 2131,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -47,7 +47,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2610,
+      "total_words": 2516,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -71,11 +71,11 @@
   ],
   "authors_ranking": [
     {
-      "name": "Ada Michalak, Agnieszka Kazimierczuk",
+      "name": "Agnieszka Kazimierczuk",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1087,
+      "total_words": 323,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -84,11 +84,11 @@
       "rank": 1
     },
     {
-      "name": "Agnieszka Kazimierczuk",
-      "outlet": "Rzeczpospolita",
+      "name": "Bartłomiej Romanek",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 960,
+      "items_analyzed": 2,
+      "total_words": 544,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -101,7 +101,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1348,
+      "total_words": 1524,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -149,11 +149,11 @@
       "rank": 6
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Mateusz Adamski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 296,
+      "items_analyzed": 3,
+      "total_words": 833,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -162,11 +162,11 @@
       "rank": 7
     },
     {
-      "name": "Robert Przybylski",
+      "name": "Mateusz Grzeszczuk",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 563,
+      "total_words": 1360,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +175,11 @@
       "rank": 8
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
+      "name": "Sławomir Draguła",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 799,
+      "items_analyzed": 1,
+      "total_words": 244,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -188,11 +188,11 @@
       "rank": 9
     },
     {
-      "name": "dd",
-      "outlet": "Kurier Poranny",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 77,
+      "total_words": 337,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -225,6 +225,19 @@
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 12
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 462,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
     }
   ]
 }
