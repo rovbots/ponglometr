@@ -1,37 +1,27 @@
 {
-  "generated_at_utc": "2026-12-13 20:54 UTC",
-  "total_items_analyzed": 24,
-  "total_words_processed": 11687,
+  "generated_at_utc": "2026-12-15 00:32 UTC",
+  "total_items_analyzed": 25,
+  "total_words_processed": 11295,
   "outlets_ranking": [
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 3225,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 0.62,
-      "top_offenses": [
-        {
-          "term": "research",
-          "count": 2,
-          "polish_equivalent": "analiza / badanie"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Prof. Antoni Dudek wskazuje, czego naprawdę obawia się Kaczyński. „Największa klęska w dziejach PiS”",
-        "url": "https://www.rp.pl/polityka/art45630941-prof-antoni-dudek-wskazuje-czego-naprawde-obawia-sie-kaczynski-najwieksza-kleska-w-dziejach-pis",
-        "density": 2.53
-      },
-      "rank": 1
-    },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1413,
+      "total_words": 1782,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 1
+    },
+    {
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2174,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -40,11 +30,11 @@
       "rank": 2
     },
     {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2171,
+      "total_words": 1473,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -53,11 +43,11 @@
       "rank": 3
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 1096,
+      "items_analyzed": 5,
+      "total_words": 2084,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -84,31 +74,21 @@
       "name": "Ada Michalak",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 1079,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 1.85,
-      "top_offenses": [
-        {
-          "term": "research",
-          "count": 2,
-          "polish_equivalent": "analiza / badanie"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Prof. Antoni Dudek wskazuje, czego naprawdę obawia się Kaczyński. „Największa klęska w dziejach PiS”",
-        "url": "https://www.rp.pl/polityka/art45630941-prof-antoni-dudek-wskazuje-czego-naprawde-obawia-sie-kaczynski-najwieksza-kleska-w-dziejach-pis",
-        "density": 2.53
-      },
+      "items_analyzed": 5,
+      "total_words": 2084,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 1
     },
     {
-      "name": "Agnieszka Kazimierczuk",
-      "outlet": "Rzeczpospolita",
+      "name": "Bartłomiej Romanek",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 740,
+      "total_words": 273,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -117,43 +97,17 @@
       "rank": 2
     },
     {
-      "name": "Aleksandra Słabisz",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 840,
+      "items_analyzed": 5,
+      "total_words": 1782,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 3
-    },
-    {
-      "name": "Bartłomiej Romanek",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 271,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 4
-    },
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1413,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 5
     },
     {
       "name": "Jakub Jabłoński",
@@ -166,14 +120,40 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 6
+      "rank": 4
+    },
+    {
+      "name": "Krzysztof Strauchmann",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 59,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 5
     },
     {
       "name": "Kurier Poranny (Redakcja)",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 881,
+      "total_words": 882,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 6
+    },
+    {
+      "name": "Marcin Żukowski",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 419,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -182,11 +162,11 @@
       "rank": 7
     },
     {
-      "name": "Marek Domagalski",
-      "outlet": "Rzeczpospolita",
+      "name": "Małgorzata Czuba-Skarzyńska",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 566,
+      "total_words": 405,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -195,11 +175,11 @@
       "rank": 8
     },
     {
-      "name": "Małgorzata Czuba-Skarzyńska",
-      "outlet": "Kurier Poranny",
+      "name": "Sławomir Draguła",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 810,
+      "items_analyzed": 1,
+      "total_words": 260,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -208,43 +188,17 @@
       "rank": 9
     },
     {
-      "name": "Mirela Mazurkiewicz",
+      "name": "Wr&oacute;żka Expiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 187,
+      "total_words": 223,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 10
-    },
-    {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 285,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 11
-    },
-    {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 219,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 12
     },
     {
       "name": "mmastalerz",
@@ -257,7 +211,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 11
     },
     {
       "name": "tbanasik",
@@ -270,7 +224,20 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 12
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 512,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
     }
   ]
 }
