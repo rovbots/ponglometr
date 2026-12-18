@@ -1,27 +1,37 @@
 {
-  "generated_at_utc": "2026-12-17 12:22 UTC",
-  "total_items_analyzed": 29,
-  "total_words_processed": 20419,
+  "generated_at_utc": "2026-12-18 11:59 UTC",
+  "total_items_analyzed": 25,
+  "total_words_processed": 15686,
   "outlets_ranking": [
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2057,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5419,
+      "total_words": 8087,
+      "ponglish_count": 1,
+      "weighted_score": 1.5,
+      "ponglish_density_per_1k": 0.19,
+      "top_offenses": [
+        {
+          "term": "scroll",
+          "count": 1,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Prawie 2 mld euro kary dla TikToka za uzależniające funkcje. Powraca pytanie, czy dzieci powinny mieć socjal-media.„Jakbyśmy wysyłali je do fabryki”",
+        "url": "https://www.forbes.pl/opinie/prawie-2-mld-euro-kary-dla-tiktoka-czy-dzieci-powinny-miec-socjal-media/cxhpq3l",
+        "density": 2.08
+      },
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2152,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -33,8 +43,8 @@
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 2505,
+      "items_analyzed": 5,
+      "total_words": 1880,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -47,7 +57,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2063,
+      "total_words": 1841,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -60,48 +70,45 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3226,
+      "total_words": 1726,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 5
-    },
-    {
-      "name": "Serwis Samorządowy PAP",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 5149,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 6
     }
   ],
   "authors_ranking": [
     {
-      "name": "(LS)",
-      "outlet": "Kurier Poranny",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 319,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
+      "items_analyzed": 5,
+      "total_words": 8087,
+      "ponglish_count": 1,
+      "weighted_score": 1.5,
+      "ponglish_density_per_1k": 0.19,
+      "top_offenses": [
+        {
+          "term": "scroll",
+          "count": 1,
+          "polish_equivalent": "sprawdź odpowiednik PL"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Prawie 2 mld euro kary dla TikToka za uzależniające funkcje. Powraca pytanie, czy dzieci powinny mieć socjal-media.„Jakbyśmy wysyłali je do fabryki”",
+        "url": "https://www.forbes.pl/opinie/prawie-2-mld-euro-kary-dla-tiktoka-czy-dzieci-powinny-miec-socjal-media/cxhpq3l",
+        "density": 2.08
+      },
       "rank": 1
     },
     {
-      "name": "Bartosz Głąb",
-      "outlet": "Kurier Poranny",
+      "name": "Adam Zygiel",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1305,
+      "total_words": 276,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -114,7 +121,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2057,
+      "total_words": 2152,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -127,7 +134,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1313,
+      "total_words": 201,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -136,11 +143,11 @@
       "rank": 4
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Jan Skoumal",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 5419,
+      "items_analyzed": 1,
+      "total_words": 625,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -149,11 +156,11 @@
       "rank": 5
     },
     {
-      "name": "Kacper Komaiszko",
-      "outlet": "Rzeczpospolita",
+      "name": "Julita Januszkiewicz",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 504,
+      "total_words": 265,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -166,7 +173,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 881,
+      "total_words": 883,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +182,11 @@
       "rank": 7
     },
     {
-      "name": "Małgorzata Krzystała",
-      "outlet": "Rzeczpospolita",
+      "name": "Stanisław S. Nicieja",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 332,
+      "total_words": 286,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -188,11 +195,11 @@
       "rank": 8
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Urszula Lesman",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 625,
+      "total_words": 624,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -201,11 +208,11 @@
       "rank": 9
     },
     {
-      "name": "Piotr Mazurkiewicz",
-      "outlet": "Rzeczpospolita",
+      "name": "Wr&oacute;żka Expiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 694,
+      "total_words": 297,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -214,11 +221,11 @@
       "rank": 10
     },
     {
-      "name": "Tomasz Wacławek",
-      "outlet": "Rzeczpospolita",
+      "name": "dd",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 383,
+      "total_words": 474,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -227,11 +234,11 @@
       "rank": 11
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "mck",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 633,
+      "items_analyzed": 2,
+      "total_words": 516,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -240,69 +247,17 @@
       "rank": 12
     },
     {
-      "name": "Wr&oacute;żka Expiria",
+      "name": "wr&oacute;żka Ekspiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 303,
+      "items_analyzed": 2,
+      "total_words": 1000,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 13
-    },
-    {
-      "name": "mmastalerz",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 2438,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 14
-    },
-    {
-      "name": "morlowska123",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1180,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 15
-    },
-    {
-      "name": "tbanasik",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 1531,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 16
-    },
-    {
-      "name": "wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 502,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 17
     }
   ]
 }
