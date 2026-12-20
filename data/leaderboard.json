@@ -1,27 +1,37 @@
 {
-  "generated_at_utc": "2026-12-19 11:29 UTC",
+  "generated_at_utc": "2026-12-20 11:38 UTC",
   "total_items_analyzed": 30,
-  "total_words_processed": 20633,
+  "total_words_processed": 19595,
   "outlets_ranking": [
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1778,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9456,
+      "total_words": 8508,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.12,
+      "top_offenses": [
+        {
+          "term": "feedback",
+          "count": 1,
+          "polish_equivalent": "informacja zwrotna"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "„Kontroferta jest jak plaster na złamaną nogę”. Awans i podwyżka od szefa po groźbie odejścia? Podziękuj",
+        "url": "https://www.forbes.pl/praca/otrzymales-podwyzke-przy-wypowiedzeniu-eksperci-przestrzegaja/hd3d4qy",
+        "density": 0.82
+      },
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2205,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -47,7 +57,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2230,
+      "total_words": 2079,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -60,7 +70,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2247,
+      "total_words": 1881,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -84,6 +94,55 @@
   ],
   "authors_ranking": [
     {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 8508,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.12,
+      "top_offenses": [
+        {
+          "term": "feedback",
+          "count": 1,
+          "polish_equivalent": "informacja zwrotna"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "„Kontroferta jest jak plaster na złamaną nogę”. Awans i podwyżka od szefa po groźbie odejścia? Podziękuj",
+        "url": "https://www.forbes.pl/praca/otrzymales-podwyzke-przy-wypowiedzeniu-eksperci-przestrzegaja/hd3d4qy",
+        "density": 0.82
+      },
+      "rank": 1
+    },
+    {
+      "name": "Ada Michalak",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 733,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Adam Podlewski",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 147,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
       "name": "Agnieszka Jasińska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
@@ -94,53 +153,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 1
-    },
-    {
-      "name": "Aleksandra Ptak-Iglewska",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 124,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
-    },
-    {
-      "name": "Barbara Hollender",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 523,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 3
-    },
-    {
-      "name": "Bartłomiej Sawicki",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1090,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 4
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Aleksandra Bełdowicz",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1778,
+      "items_analyzed": 1,
+      "total_words": 492,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -149,30 +169,17 @@
       "rank": 5
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9456,
+      "total_words": 2205,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 6
-    },
-    {
-      "name": "Jakub Czermiński",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 371,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 7
     },
     {
       "name": "Julita Januszkiewicz",
@@ -185,33 +192,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 8
-    },
-    {
-      "name": "KT",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 357,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 9
-    },
-    {
-      "name": "Klara Klinger",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 139,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 10
+      "rank": 7
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -224,33 +205,59 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 11
+      "rank": 8
     },
     {
-      "name": "Mirosław Dragon",
+      "name": "Sławomir Draguła",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 561,
+      "items_analyzed": 1,
+      "total_words": 282,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 12
+      "rank": 9
+    },
+    {
+      "name": "Urszula Lesman",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 509,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 10
     },
     {
       "name": "Wr&oacute;żka Ekspiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 492,
+      "total_words": 354,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 11
+    },
+    {
+      "name": "Wr&oacute;żka Expiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 623,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 12
     },
     {
       "name": "dd",
@@ -263,7 +270,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 13
     },
     {
       "name": "mck",
@@ -276,7 +283,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 15
+      "rank": 14
     },
     {
       "name": "mrozalska",
@@ -289,7 +296,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 16
+      "rank": 15
     },
     {
       "name": "tbanasik",
@@ -302,7 +309,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 17
+      "rank": 16
     }
   ]
 }
