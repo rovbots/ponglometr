@@ -1,27 +1,37 @@
 {
-  "generated_at_utc": "2026-12-22 13:29 UTC",
-  "total_items_analyzed": 28,
-  "total_words_processed": 20209,
+  "generated_at_utc": "2026-12-23 13:06 UTC",
+  "total_items_analyzed": 30,
+  "total_words_processed": 28636,
   "outlets_ranking": [
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1753,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 7653,
+      "total_words": 14841,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.07,
+      "top_offenses": [
+        {
+          "term": "content",
+          "count": 1,
+          "polish_equivalent": "treść / materiały"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Polscy „królowie staników” w porę ubiegli konkurencję. Ale gdyby w kryzysie słuchali rodziny, dziś firma mogłaby nie istnieć",
+        "url": "https://www.forbes.pl/biznes/gorteks-polscy-krolowie-stanikow-gdyby-sluchali-rodziny-firma-moglaby-nie-istniec/lxlxkxn",
+        "density": 0.36
+      },
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2620,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -34,7 +44,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3954,
+      "total_words": 3449,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -46,8 +56,8 @@
       "name": "Nowa Trybuna Opolska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 763,
+      "items_analyzed": 5,
+      "total_words": 2230,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -60,7 +70,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2896,
+      "total_words": 1886,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -73,7 +83,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3190,
+      "total_words": 3610,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -83,6 +93,29 @@
     }
   ],
   "authors_ranking": [
+    {
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 14841,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.07,
+      "top_offenses": [
+        {
+          "term": "content",
+          "count": 1,
+          "polish_equivalent": "treść / materiały"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Polscy „królowie staników” w porę ubiegli konkurencję. Ale gdyby w kryzysie słuchali rodziny, dziś firma mogłaby nie istnieć",
+        "url": "https://www.forbes.pl/biznes/gorteks-polscy-krolowie-stanikow-gdyby-sluchali-rodziny-firma-moglaby-nie-istniec/lxlxkxn",
+        "density": 0.36
+      },
+      "rank": 1
+    },
     {
       "name": "(dj)",
       "outlet": "Kurier Poranny",
@@ -94,7 +127,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "Adrian Kuźmiuk",
@@ -107,27 +140,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 2
-    },
-    {
-      "name": "Artur Bartkiewicz",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 517,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 3
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Artur Bartkiewicz, Ada Michalak",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1753,
+      "items_analyzed": 1,
+      "total_words": 465,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -136,11 +156,11 @@
       "rank": 4
     },
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Dominika Pietrzyk",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 7653,
+      "items_analyzed": 1,
+      "total_words": 506,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -149,11 +169,11 @@
       "rank": 5
     },
     {
-      "name": "Iwona Trusewicz",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 343,
+      "items_analyzed": 5,
+      "total_words": 2620,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -162,11 +182,11 @@
       "rank": 6
     },
     {
-      "name": "Kacper Komaiszko",
-      "outlet": "Rzeczpospolita",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 399,
+      "total_words": 498,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +195,11 @@
       "rank": 7
     },
     {
-      "name": "Kurier Poranny (Redakcja)",
-      "outlet": "Kurier Poranny",
+      "name": "Mateusz Adamski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 881,
+      "items_analyzed": 1,
+      "total_words": 246,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -191,8 +211,8 @@
       "name": "Małgorzata Czuba-Skarzyńska",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 705,
+      "items_analyzed": 4,
+      "total_words": 1166,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -205,7 +225,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 61,
+      "total_words": 119,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -217,8 +237,8 @@
       "name": "Mirosław Dragon",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 763,
+      "items_analyzed": 2,
+      "total_words": 1124,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -227,11 +247,11 @@
       "rank": 11
     },
     {
-      "name": "rp.pl",
+      "name": "Urszula Lesman",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1576,
+      "total_words": 550,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -240,17 +260,56 @@
       "rank": 12
     },
     {
-      "name": "tbanasik",
+      "name": "mcelmer",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 3190,
+      "items_analyzed": 1,
+      "total_words": 918,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 13
+    },
+    {
+      "name": "mmastalerz",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 1096,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 14
+    },
+    {
+      "name": "tbanasik",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 3,
+      "total_words": 1596,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 15
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 523,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 16
     }
   ]
 }
