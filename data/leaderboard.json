@@ -1,83 +1,53 @@
 {
-  "generated_at_utc": "2026-12-25 13:03 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 24925,
+  "generated_at_utc": "2026-12-26 12:26 UTC",
+  "total_items_analyzed": 29,
+  "total_words_processed": 22889,
   "outlets_ranking": [
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1278,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.78,
-      "top_offenses": [
-        {
-          "term": "case",
-          "count": 1,
-          "polish_equivalent": "przypadek / sprawa"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "18-latek zginął za kierownicą legendy polskiej motoryzacji. Nie miał szans w zderzeniu z traktorem",
-        "url": "https://www.fakt.pl/wydarzenia/polska/warszawa/fiat-126p-rozbity-w-zderzeniu-z-traktorem-zginal-18-letni-kierowca/r1wx7z5",
-        "density": 5.15
-      },
+      "total_words": 1366,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 1
-    },
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2712,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.37,
-      "top_offenses": [
-        {
-          "term": "deterrenc",
-          "count": 1,
-          "polish_equivalent": "odstraszanie"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Finlandia zestrzeliła pocisk. Stubb: to prawdopodobnie rosyjski Ch-101",
-        "url": "https://www.rp.pl/konflikty-zbrojne/art45682691-finlandia-zestrzelila-pocisk-stubb-to-prawdopodobnie-rosyjski-ch-101",
-        "density": 3.12
-      },
-      "rank": 2
     },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 9917,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.1,
-      "top_offenses": [
-        {
-          "term": "deadlin",
-          "count": 1,
-          "polish_equivalent": "termin ostateczny"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Degrengolada rynku pracy w Warszawie, Krakowie i Wrocławiu. „Rynek udziela właśnie lekcji pokory kadrze menadżerskiej”",
-        "url": "https://www.forbes.pl/praca/degrengolada-na-polskim-rynku-pracy-przyszlosc-polskich-specjalistow-zagrozona/n1me1qn",
-        "density": 0.78
-      },
-      "rank": 3
+      "total_words": 10905,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
     },
     {
       "name": "Kurier Poranny",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4035,
+      "total_words": 3007,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 4,
+      "total_words": 1012,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -86,11 +56,11 @@
       "rank": 4
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1169,
+      "total_words": 2589,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -103,7 +73,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5814,
+      "total_words": 4010,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -118,76 +88,46 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 533,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 1.88,
-      "top_offenses": [
-        {
-          "term": "deterrenc",
-          "count": 1,
-          "polish_equivalent": "odstraszanie"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Finlandia zestrzeliła pocisk. Stubb: to prawdopodobnie rosyjski Ch-101",
-        "url": "https://www.rp.pl/konflikty-zbrojne/art45682691-finlandia-zestrzelila-pocisk-stubb-to-prawdopodobnie-rosyjski-ch-101",
-        "density": 3.12
-      },
+      "total_words": 575,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 1
+    },
+    {
+      "name": "DW",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 53,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Dariusz Matyjaszczyk",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 249,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1278,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.78,
-      "top_offenses": [
-        {
-          "term": "case",
-          "count": 1,
-          "polish_equivalent": "przypadek / sprawa"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "18-latek zginął za kierownicą legendy polskiej motoryzacji. Nie miał szans w zderzeniu z traktorem",
-        "url": "https://www.fakt.pl/wydarzenia/polska/warszawa/fiat-126p-rozbity-w-zderzeniu-z-traktorem-zginal-18-letni-kierowca/r1wx7z5",
-        "density": 5.15
-      },
-      "rank": 2
-    },
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 9917,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.1,
-      "top_offenses": [
-        {
-          "term": "deadlin",
-          "count": 1,
-          "polish_equivalent": "termin ostateczny"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Degrengolada rynku pracy w Warszawie, Krakowie i Wrocławiu. „Rynek udziela właśnie lekcji pokory kadrze menadżerskiej”",
-        "url": "https://www.forbes.pl/praca/degrengolada-na-polskim-rynku-pracy-przyszlosc-polskich-specjalistow-zagrozona/n1me1qn",
-        "density": 0.78
-      },
-      "rank": 3
-    },
-    {
-      "name": "(dj)",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1218,
+      "total_words": 1366,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -196,11 +136,11 @@
       "rank": 4
     },
     {
-      "name": "Adam Roguski",
-      "outlet": "Rzeczpospolita",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1002,
+      "items_analyzed": 5,
+      "total_words": 10905,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -209,11 +149,11 @@
       "rank": 5
     },
     {
-      "name": "DW",
+      "name": "Jakub Jabłoński",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 106,
+      "items_analyzed": 1,
+      "total_words": 190,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -222,11 +162,11 @@
       "rank": 6
     },
     {
-      "name": "Dariusz Matyjaszczyk",
-      "outlet": "Kurier Poranny",
+      "name": "Magdalena Kawalec-Segond",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 501,
+      "items_analyzed": 1,
+      "total_words": 150,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -235,11 +175,11 @@
       "rank": 7
     },
     {
-      "name": "Redakcja online",
+      "name": "Mirosław Dragon",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 397,
+      "items_analyzed": 3,
+      "total_words": 781,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -248,11 +188,11 @@
       "rank": 8
     },
     {
-      "name": "Robert Biskupski",
+      "name": "Szczepan Mroczek",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 1177,
+      "items_analyzed": 1,
+      "total_words": 1573,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -261,11 +201,11 @@
       "rank": 9
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Urszula Lesman",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 261,
+      "total_words": 291,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -274,11 +214,11 @@
       "rank": 10
     },
     {
-      "name": "Wr&oacute;żka Expiria",
+      "name": "Wr&oacute;żka Ekspiria",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 206,
+      "total_words": 231,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -313,11 +253,11 @@
       "rank": 13
     },
     {
-      "name": "mcelmer",
+      "name": "mmastalerz",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 2790,
+      "total_words": 1194,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -326,11 +266,11 @@
       "rank": 14
     },
     {
-      "name": "mmastalerz",
+      "name": "morlowska123",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1194,
+      "total_words": 986,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
