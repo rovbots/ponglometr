@@ -1,27 +1,47 @@
 {
-  "generated_at_utc": "2026-12-26 12:26 UTC",
-  "total_items_analyzed": 29,
-  "total_words_processed": 22889,
+  "generated_at_utc": "2026-12-27 12:40 UTC",
+  "total_items_analyzed": 30,
+  "total_words_processed": 29225,
   "outlets_ranking": [
-    {
-      "name": "Fakt",
-      "outlet": "Fakt",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1366,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 1
-    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 10905,
+      "total_words": 12091,
+      "ponglish_count": 7,
+      "weighted_score": 7.0,
+      "ponglish_density_per_1k": 0.58,
+      "top_offenses": [
+        {
+          "term": "research",
+          "count": 3,
+          "polish_equivalent": "analiza / badanie"
+        },
+        {
+          "term": "content",
+          "count": 2,
+          "polish_equivalent": "treść / materiały"
+        },
+        {
+          "term": "ipo",
+          "count": 1,
+          "polish_equivalent": "pierwsza oferta publiczna"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "„Nikt nas nie pytał, co jest prawdą, a co kłamstwem. Moją córkę wciągnięto w polityczną grę”. Matka Kornelii Wieczorek odpiera zarzuty [WYWIAD]",
+        "url": "https://www.forbes.pl/forbeswomen/atak-na-moja-corke-byl-przemyslany-rozmowa-z-matka-kornelii-wieczorek/p6v5y07",
+        "density": 1.39
+      },
+      "rank": 1
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1422,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -34,7 +54,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3007,
+      "total_words": 3707,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -46,8 +66,8 @@
       "name": "Nowa Trybuna Opolska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 1012,
+      "items_analyzed": 5,
+      "total_words": 1775,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -60,7 +80,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2589,
+      "total_words": 5346,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -73,7 +93,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4010,
+      "total_words": 4884,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -84,24 +104,44 @@
   ],
   "authors_ranking": [
     {
-      "name": "Adam Zygiel",
-      "outlet": "Rzeczpospolita",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 575,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
+      "items_analyzed": 5,
+      "total_words": 12091,
+      "ponglish_count": 7,
+      "weighted_score": 7.0,
+      "ponglish_density_per_1k": 0.58,
+      "top_offenses": [
+        {
+          "term": "research",
+          "count": 3,
+          "polish_equivalent": "analiza / badanie"
+        },
+        {
+          "term": "content",
+          "count": 2,
+          "polish_equivalent": "treść / materiały"
+        },
+        {
+          "term": "ipo",
+          "count": 1,
+          "polish_equivalent": "pierwsza oferta publiczna"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "„Nikt nas nie pytał, co jest prawdą, a co kłamstwem. Moją córkę wciągnięto w polityczną grę”. Matka Kornelii Wieczorek odpiera zarzuty [WYWIAD]",
+        "url": "https://www.forbes.pl/forbeswomen/atak-na-moja-corke-byl-przemyslany-rozmowa-z-matka-kornelii-wieczorek/p6v5y07",
+        "density": 1.39
+      },
       "rank": 1
     },
     {
-      "name": "DW",
-      "outlet": "Kurier Poranny",
+      "name": "Adam Zygiel",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 53,
+      "total_words": 352,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -110,11 +150,11 @@
       "rank": 2
     },
     {
-      "name": "Dariusz Matyjaszczyk",
-      "outlet": "Kurier Poranny",
+      "name": "Alicja Wasielewska",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 249,
+      "total_words": 3777,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -127,26 +167,13 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1366,
+      "total_words": 1422,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 4
-    },
-    {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 10905,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 5
     },
     {
       "name": "Jakub Jabłoński",
@@ -159,14 +186,27 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
+      "rank": 5
+    },
+    {
+      "name": "KT",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 131,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 6
     },
     {
-      "name": "Magdalena Kawalec-Segond",
-      "outlet": "Rzeczpospolita",
+      "name": "Kurier Poranny (Redakcja)",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 150,
+      "total_words": 115,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -175,11 +215,11 @@
       "rank": 7
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Małgorzata Krzystała",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 781,
+      "items_analyzed": 1,
+      "total_words": 304,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -188,11 +228,11 @@
       "rank": 8
     },
     {
-      "name": "Szczepan Mroczek",
-      "outlet": "Rzeczpospolita",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1573,
+      "items_analyzed": 3,
+      "total_words": 1134,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -201,11 +241,11 @@
       "rank": 9
     },
     {
-      "name": "Urszula Lesman",
+      "name": "Paweł Rochowicz",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 291,
+      "total_words": 84,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -214,11 +254,11 @@
       "rank": 10
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Przemysław Malinowski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 231,
+      "total_words": 829,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -227,17 +267,30 @@
       "rank": 11
     },
     {
-      "name": "adek",
-      "outlet": "Kurier Poranny",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1672,
+      "total_words": 510,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 12
+    },
+    {
+      "name": "adek",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 2559,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
     },
     {
       "name": "krk",
@@ -250,7 +303,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 14
     },
     {
       "name": "mmastalerz",
@@ -263,27 +316,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 15
     },
     {
       "name": "morlowska123",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 986,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 15
-    },
-    {
-      "name": "mrozalska",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1226,
+      "items_analyzed": 2,
+      "total_words": 3086,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
