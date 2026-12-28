@@ -1,38 +1,28 @@
 {
-  "generated_at_utc": "2026-12-27 12:40 UTC",
+  "generated_at_utc": "2026-12-28 15:35 UTC",
   "total_items_analyzed": 30,
-  "total_words_processed": 29225,
+  "total_words_processed": 30064,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 12091,
-      "ponglish_count": 7,
-      "weighted_score": 7.0,
-      "ponglish_density_per_1k": 0.58,
+      "total_words": 10006,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.1,
       "top_offenses": [
         {
           "term": "research",
-          "count": 3,
-          "polish_equivalent": "analiza / badanie"
-        },
-        {
-          "term": "content",
-          "count": 2,
-          "polish_equivalent": "treść / materiały"
-        },
-        {
-          "term": "ipo",
           "count": 1,
-          "polish_equivalent": "pierwsza oferta publiczna"
+          "polish_equivalent": "analiza / badanie"
         }
       ],
       "worst_offense_source": {
-        "title": "„Nikt nas nie pytał, co jest prawdą, a co kłamstwem. Moją córkę wciągnięto w polityczną grę”. Matka Kornelii Wieczorek odpiera zarzuty [WYWIAD]",
-        "url": "https://www.forbes.pl/forbeswomen/atak-na-moja-corke-byl-przemyslany-rozmowa-z-matka-kornelii-wieczorek/p6v5y07",
-        "density": 1.39
+        "title": "Polacy wracają z Wysp. „Mój ponad 30-letni szef, dyrektor funduszu inwestycyjnego, mieszkał ze współlokatorem” [REPORTAŻ]",
+        "url": "https://www.forbes.pl/life/polacy-wracaja-z-wysp-byl-brexit-bedzie-breturn/8z2ldpr",
+        "density": 0.32
       },
       "rank": 1
     },
@@ -41,7 +31,7 @@
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1422,
+      "total_words": 1829,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -54,7 +44,7 @@
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 3707,
+      "total_words": 2282,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -67,7 +57,7 @@
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1775,
+      "total_words": 1984,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -80,7 +70,7 @@
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5346,
+      "total_words": 2075,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -93,7 +83,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4884,
+      "total_words": 11888,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -108,40 +98,30 @@
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 12091,
-      "ponglish_count": 7,
-      "weighted_score": 7.0,
-      "ponglish_density_per_1k": 0.58,
+      "total_words": 10006,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.1,
       "top_offenses": [
         {
           "term": "research",
-          "count": 3,
-          "polish_equivalent": "analiza / badanie"
-        },
-        {
-          "term": "content",
-          "count": 2,
-          "polish_equivalent": "treść / materiały"
-        },
-        {
-          "term": "ipo",
           "count": 1,
-          "polish_equivalent": "pierwsza oferta publiczna"
+          "polish_equivalent": "analiza / badanie"
         }
       ],
       "worst_offense_source": {
-        "title": "„Nikt nas nie pytał, co jest prawdą, a co kłamstwem. Moją córkę wciągnięto w polityczną grę”. Matka Kornelii Wieczorek odpiera zarzuty [WYWIAD]",
-        "url": "https://www.forbes.pl/forbeswomen/atak-na-moja-corke-byl-przemyslany-rozmowa-z-matka-kornelii-wieczorek/p6v5y07",
-        "density": 1.39
+        "title": "Polacy wracają z Wysp. „Mój ponad 30-letni szef, dyrektor funduszu inwestycyjnego, mieszkał ze współlokatorem” [REPORTAŻ]",
+        "url": "https://www.forbes.pl/life/polacy-wracaja-z-wysp-byl-brexit-bedzie-breturn/8z2ldpr",
+        "density": 0.32
       },
       "rank": 1
     },
     {
-      "name": "Adam Zygiel",
+      "name": "Ada Michalak",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 352,
+      "total_words": 1165,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -150,11 +130,11 @@
       "rank": 2
     },
     {
-      "name": "Alicja Wasielewska",
-      "outlet": "Rzeczpospolita",
+      "name": "Agnieszka Aulich",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 3777,
+      "items_analyzed": 3,
+      "total_words": 1303,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -163,11 +143,11 @@
       "rank": 3
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Agnieszka Kazimierczuk",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1422,
+      "items_analyzed": 1,
+      "total_words": 488,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -176,11 +156,11 @@
       "rank": 4
     },
     {
-      "name": "Jakub Jabłoński",
-      "outlet": "Kurier Poranny",
+      "name": "Andrzej Łomanowski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 190,
+      "total_words": 136,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -189,17 +169,30 @@
       "rank": 5
     },
     {
-      "name": "KT",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Brigitte Gautier",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 131,
+      "total_words": 143,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 6
+    },
+    {
+      "name": "Fakt",
+      "outlet": "Fakt",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1829,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 7
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -212,27 +205,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 7
-    },
-    {
-      "name": "Małgorzata Krzystała",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 304,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 8
     },
     {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Samar Abunada",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1134,
+      "items_analyzed": 1,
+      "total_words": 143,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -241,11 +221,11 @@
       "rank": 9
     },
     {
-      "name": "Paweł Rochowicz",
-      "outlet": "Rzeczpospolita",
+      "name": "Wr&oacute;żka Expiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 84,
+      "total_words": 227,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -254,11 +234,11 @@
       "rank": 10
     },
     {
-      "name": "Przemysław Malinowski",
-      "outlet": "Rzeczpospolita",
+      "name": "adek",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 829,
+      "total_words": 889,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -267,11 +247,11 @@
       "rank": 11
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "ma",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 510,
+      "total_words": 385,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -280,11 +260,11 @@
       "rank": 12
     },
     {
-      "name": "adek",
+      "name": "mad",
       "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 2559,
+      "total_words": 858,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -293,11 +273,11 @@
       "rank": 13
     },
     {
-      "name": "krk",
-      "outlet": "Kurier Poranny",
+      "name": "mcelmer",
+      "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 843,
+      "items_analyzed": 2,
+      "total_words": 3912,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -310,7 +290,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 1194,
+      "total_words": 6430,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -322,8 +302,8 @@
       "name": "morlowska123",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 3086,
+      "items_analyzed": 1,
+      "total_words": 822,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -335,14 +315,27 @@
       "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 604,
+      "items_analyzed": 1,
+      "total_words": 724,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 17
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 489,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 18
     }
   ]
 }
