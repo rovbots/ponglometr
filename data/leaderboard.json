@@ -1,50 +1,65 @@
 {
-  "generated_at_utc": "2026-12-28 15:35 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 30064,
+  "generated_at_utc": "2026-12-29 14:33 UTC",
+  "total_items_analyzed": 29,
+  "total_words_processed": 22640,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 10006,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.1,
+      "total_words": 4099,
+      "ponglish_count": 2,
+      "weighted_score": 2.2,
+      "ponglish_density_per_1k": 0.54,
       "top_offenses": [
         {
-          "term": "research",
+          "term": "gamechanger",
           "count": 1,
-          "polish_equivalent": "analiza / badanie"
+          "polish_equivalent": "przełom / czynnik zmieniający reguły gry"
+        },
+        {
+          "term": "content",
+          "count": 1,
+          "polish_equivalent": "treść / materiały"
         }
       ],
       "worst_offense_source": {
-        "title": "Polacy wracają z Wysp. „Mój ponad 30-letni szef, dyrektor funduszu inwestycyjnego, mieszkał ze współlokatorem” [REPORTAŻ]",
-        "url": "https://www.forbes.pl/life/polacy-wracaja-z-wysp-byl-brexit-bedzie-breturn/8z2ldpr",
-        "density": 0.32
+        "title": "Przejął jedną z najbardziej prestiżowych fabryk Levi’sa w Płocku. To był game changer: „padły nam serwery”",
+        "url": "https://www.forbes.pl/biznes/jan-spekter-przejal-fabryke-po-levis-producent-spodni-liczy-na-patriotyzm-gospodarczy/0wkvezh",
+        "density": 0.69
       },
       "rank": 1
+    },
+    {
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2106,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.47,
+      "top_offenses": [
+        {
+          "term": "eskalacj",
+          "count": 1,
+          "polish_equivalent": "zaostrzenie konfliktu"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Biura podróży wygrały z administracją Donalda Trumpa. Wycieczki po Ameryce nie zdrożeją",
+        "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45694651-biura-podrozy-wygraly-z-administracja-donalda-trumpa-wycieczki-po-ameryce-nie-zdrozeja",
+        "density": 2.43
+      },
+      "rank": 2
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1829,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
-    },
-    {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2282,
+      "total_words": 2219,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -53,11 +68,11 @@
       "rank": 3
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1984,
+      "total_words": 2038,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -66,11 +81,11 @@
       "rank": 4
     },
     {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2075,
+      "items_analyzed": 4,
+      "total_words": 569,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -83,7 +98,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 11888,
+      "total_words": 11609,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -94,47 +109,62 @@
   ],
   "authors_ranking": [
     {
-      "name": "Forbes Polska",
-      "outlet": "Forbes Polska",
+      "name": "Andrzej Pawluszek",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 10006,
+      "items_analyzed": 1,
+      "total_words": 412,
       "ponglish_count": 1,
       "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.1,
+      "ponglish_density_per_1k": 2.43,
       "top_offenses": [
         {
-          "term": "research",
+          "term": "eskalacj",
           "count": 1,
-          "polish_equivalent": "analiza / badanie"
+          "polish_equivalent": "zaostrzenie konfliktu"
         }
       ],
       "worst_offense_source": {
-        "title": "Polacy wracają z Wysp. „Mój ponad 30-letni szef, dyrektor funduszu inwestycyjnego, mieszkał ze współlokatorem” [REPORTAŻ]",
-        "url": "https://www.forbes.pl/life/polacy-wracaja-z-wysp-byl-brexit-bedzie-breturn/8z2ldpr",
-        "density": 0.32
+        "title": "Biura podróży wygrały z administracją Donalda Trumpa. Wycieczki po Ameryce nie zdrożeją",
+        "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45694651-biura-podrozy-wygraly-z-administracja-donalda-trumpa-wycieczki-po-ameryce-nie-zdrozeja",
+        "density": 2.43
       },
       "rank": 1
     },
     {
-      "name": "Ada Michalak",
-      "outlet": "Rzeczpospolita",
+      "name": "Forbes Polska",
+      "outlet": "Forbes Polska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 1165,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
+      "items_analyzed": 5,
+      "total_words": 4099,
+      "ponglish_count": 2,
+      "weighted_score": 2.2,
+      "ponglish_density_per_1k": 0.54,
+      "top_offenses": [
+        {
+          "term": "gamechanger",
+          "count": 1,
+          "polish_equivalent": "przełom / czynnik zmieniający reguły gry"
+        },
+        {
+          "term": "content",
+          "count": 1,
+          "polish_equivalent": "treść / materiały"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Przejął jedną z najbardziej prestiżowych fabryk Levi’sa w Płocku. To był game changer: „padły nam serwery”",
+        "url": "https://www.forbes.pl/biznes/jan-spekter-przejal-fabryke-po-levis-producent-spodni-liczy-na-patriotyzm-gospodarczy/0wkvezh",
+        "density": 0.69
+      },
       "rank": 2
     },
     {
       "name": "Agnieszka Aulich",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1303,
+      "items_analyzed": 1,
+      "total_words": 464,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -143,11 +173,11 @@
       "rank": 3
     },
     {
-      "name": "Agnieszka Kazimierczuk",
+      "name": "Alicja Podskoczy",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 488,
+      "total_words": 305,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -156,11 +186,11 @@
       "rank": 4
     },
     {
-      "name": "Andrzej Łomanowski",
+      "name": "Bartłomiej Sawicki",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 136,
+      "total_words": 640,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -169,11 +199,11 @@
       "rank": 5
     },
     {
-      "name": "Brigitte Gautier",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 143,
+      "items_analyzed": 5,
+      "total_words": 2219,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -182,17 +212,43 @@
       "rank": 6
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Joanna Kamińska",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1829,
+      "items_analyzed": 1,
+      "total_words": 616,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 7
+    },
+    {
+      "name": "Jędrzej Bielecki",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 133,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 8
+    },
+    {
+      "name": "KT",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 106,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 9
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -205,40 +261,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 8
-    },
-    {
-      "name": "Samar Abunada",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 143,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 9
-    },
-    {
-      "name": "Wr&oacute;żka Expiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 227,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 10
     },
     {
-      "name": "adek",
-      "outlet": "Kurier Poranny",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 889,
+      "items_analyzed": 3,
+      "total_words": 463,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -263,8 +293,8 @@
       "name": "mad",
       "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 858,
+      "items_analyzed": 1,
+      "total_words": 429,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -277,7 +307,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 2,
-      "total_words": 3912,
+      "total_words": 4196,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -299,11 +329,11 @@
       "rank": 15
     },
     {
-      "name": "morlowska123",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "redakcja Regiodom, adwokat Joanna Wajsnis",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 822,
+      "total_words": 645,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -315,27 +345,14 @@
       "name": "tbanasik",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 724,
+      "items_analyzed": 2,
+      "total_words": 983,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 17
-    },
-    {
-      "name": "wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 489,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 18
     }
   ]
 }
