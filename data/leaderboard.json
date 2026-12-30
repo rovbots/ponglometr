@@ -1,65 +1,55 @@
 {
-  "generated_at_utc": "2026-12-29 14:33 UTC",
-  "total_items_analyzed": 29,
-  "total_words_processed": 22640,
+  "generated_at_utc": "2026-12-30 13:40 UTC",
+  "total_items_analyzed": 30,
+  "total_words_processed": 23329,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4099,
+      "total_words": 5128,
       "ponglish_count": 2,
-      "weighted_score": 2.2,
-      "ponglish_density_per_1k": 0.54,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.39,
       "top_offenses": [
         {
-          "term": "gamechanger",
+          "term": "mindset",
           "count": 1,
-          "polish_equivalent": "przełom / czynnik zmieniający reguły gry"
+          "polish_equivalent": "nastawienie / sposób myślenia"
         },
         {
-          "term": "content",
+          "term": "pitch",
           "count": 1,
-          "polish_equivalent": "treść / materiały"
+          "polish_equivalent": "prezentacja / oferta"
         }
       ],
       "worst_offense_source": {
-        "title": "Przejął jedną z najbardziej prestiżowych fabryk Levi’sa w Płocku. To był game changer: „padły nam serwery”",
-        "url": "https://www.forbes.pl/biznes/jan-spekter-przejal-fabryke-po-levis-producent-spodni-liczy-na-patriotyzm-gospodarczy/0wkvezh",
-        "density": 0.69
+        "title": "Bahía del Duque – kameralna posiadłość w ogrodzie nad oceanem",
+        "url": "https://www.forbes.pl/life/bahia-del-duque-na-teneryfie-luksus-historia-i-ogrod-jak-z-bajki/rpkbcgy",
+        "density": 0.94
       },
       "rank": 1
-    },
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2106,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 0.47,
-      "top_offenses": [
-        {
-          "term": "eskalacj",
-          "count": 1,
-          "polish_equivalent": "zaostrzenie konfliktu"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Biura podróży wygrały z administracją Donalda Trumpa. Wycieczki po Ameryce nie zdrożeją",
-        "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45694651-biura-podrozy-wygraly-z-administracja-donalda-trumpa-wycieczki-po-ameryce-nie-zdrozeja",
-        "density": 2.43
-      },
-      "rank": 2
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2219,
+      "total_words": 1750,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 2
+    },
+    {
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 1778,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -68,11 +58,11 @@
       "rank": 3
     },
     {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2038,
+      "total_words": 2849,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -81,11 +71,11 @@
       "rank": 4
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 4,
-      "total_words": 569,
+      "items_analyzed": 5,
+      "total_words": 2338,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -98,7 +88,7 @@
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 11609,
+      "total_words": 9486,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -109,55 +99,71 @@
   ],
   "authors_ranking": [
     {
-      "name": "Andrzej Pawluszek",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 412,
-      "ponglish_count": 1,
-      "weighted_score": 1.0,
-      "ponglish_density_per_1k": 2.43,
-      "top_offenses": [
-        {
-          "term": "eskalacj",
-          "count": 1,
-          "polish_equivalent": "zaostrzenie konfliktu"
-        }
-      ],
-      "worst_offense_source": {
-        "title": "Biura podróży wygrały z administracją Donalda Trumpa. Wycieczki po Ameryce nie zdrożeją",
-        "url": "https://turystyka.rp.pl/zanim-wyjedziesz/art45694651-biura-podrozy-wygraly-z-administracja-donalda-trumpa-wycieczki-po-ameryce-nie-zdrozeja",
-        "density": 2.43
-      },
-      "rank": 1
-    },
-    {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 4099,
+      "total_words": 5128,
       "ponglish_count": 2,
-      "weighted_score": 2.2,
-      "ponglish_density_per_1k": 0.54,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.39,
       "top_offenses": [
         {
-          "term": "gamechanger",
+          "term": "mindset",
           "count": 1,
-          "polish_equivalent": "przełom / czynnik zmieniający reguły gry"
+          "polish_equivalent": "nastawienie / sposób myślenia"
         },
         {
-          "term": "content",
+          "term": "pitch",
           "count": 1,
-          "polish_equivalent": "treść / materiały"
+          "polish_equivalent": "prezentacja / oferta"
         }
       ],
       "worst_offense_source": {
-        "title": "Przejął jedną z najbardziej prestiżowych fabryk Levi’sa w Płocku. To był game changer: „padły nam serwery”",
-        "url": "https://www.forbes.pl/biznes/jan-spekter-przejal-fabryke-po-levis-producent-spodni-liczy-na-patriotyzm-gospodarczy/0wkvezh",
-        "density": 0.69
+        "title": "Bahía del Duque – kameralna posiadłość w ogrodzie nad oceanem",
+        "url": "https://www.forbes.pl/life/bahia-del-duque-na-teneryfie-luksus-historia-i-ogrod-jak-z-bajki/rpkbcgy",
+        "density": 0.94
       },
+      "rank": 1
+    },
+    {
+      "name": "(adek)",
+      "outlet": "Kurier Poranny",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 125,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
       "rank": 2
+    },
+    {
+      "name": "Ada Michalak",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 399,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 3
+    },
+    {
+      "name": "Adam Zygiel",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 163,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 4
     },
     {
       "name": "Agnieszka Aulich",
@@ -170,40 +176,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 3
-    },
-    {
-      "name": "Alicja Podskoczy",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 305,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 4
-    },
-    {
-      "name": "Bartłomiej Sawicki",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 640,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 5
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Agnieszka Jasińska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2219,
+      "items_analyzed": 1,
+      "total_words": 820,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -212,11 +192,11 @@
       "rank": 6
     },
     {
-      "name": "Joanna Kamińska",
-      "outlet": "Rzeczpospolita",
+      "name": "Aneta Kolesińska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 616,
+      "total_words": 690,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -225,11 +205,11 @@
       "rank": 7
     },
     {
-      "name": "Jędrzej Bielecki",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 133,
+      "items_analyzed": 5,
+      "total_words": 1750,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -238,17 +218,30 @@
       "rank": 8
     },
     {
-      "name": "KT",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Izabela Popko",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 106,
+      "total_words": 591,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 9
+    },
+    {
+      "name": "Kamil Nadolski",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 908,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 10
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -261,33 +254,46 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 10
-    },
-    {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 463,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 11
     },
     {
-      "name": "ma",
-      "outlet": "Kurier Poranny",
+      "name": "Małgorzata Krzystała",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 385,
+      "total_words": 277,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 12
+    },
+    {
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 29,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 13
+    },
+    {
+      "name": "Sławomir Draguła",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 810,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 14
     },
     {
       "name": "mad",
@@ -300,33 +306,46 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 13
+      "rank": 15
     },
     {
       "name": "mcelmer",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 4196,
+      "items_analyzed": 1,
+      "total_words": 3572,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 14
+      "rank": 16
     },
     {
-      "name": "mmastalerz",
+      "name": "morlowska123",
       "outlet": "Serwis Samorządowy PAP",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 6430,
+      "items_analyzed": 2,
+      "total_words": 3298,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 15
+      "rank": 17
+    },
+    {
+      "name": "mrozalska",
+      "outlet": "Serwis Samorządowy PAP",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 2616,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 18
     },
     {
       "name": "redakcja Regiodom, adwokat Joanna Wajsnis",
@@ -339,20 +358,20 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 16
+      "rank": 19
     },
     {
-      "name": "tbanasik",
-      "outlet": "Serwis Samorządowy PAP",
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 983,
+      "items_analyzed": 1,
+      "total_words": 500,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 17
+      "rank": 20
     }
   ]
 }
