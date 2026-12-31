@@ -1,55 +1,70 @@
 {
-  "generated_at_utc": "2026-12-30 13:40 UTC",
-  "total_items_analyzed": 30,
-  "total_words_processed": 23329,
+  "generated_at_utc": "2026-12-31 13:54 UTC",
+  "total_items_analyzed": 24,
+  "total_words_processed": 16224,
   "outlets_ranking": [
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5128,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 0.39,
+      "total_words": 8409,
+      "ponglish_count": 6,
+      "weighted_score": 6.3,
+      "ponglish_density_per_1k": 0.75,
       "top_offenses": [
         {
-          "term": "mindset",
-          "count": 1,
-          "polish_equivalent": "nastawienie / sposób myślenia"
+          "term": "research",
+          "count": 2,
+          "polish_equivalent": "analiza / badanie"
         },
         {
           "term": "pitch",
           "count": 1,
           "polish_equivalent": "prezentacja / oferta"
+        },
+        {
+          "term": "branding",
+          "count": 1,
+          "polish_equivalent": "budowanie marki"
         }
       ],
       "worst_offense_source": {
-        "title": "Bahía del Duque – kameralna posiadłość w ogrodzie nad oceanem",
-        "url": "https://www.forbes.pl/life/bahia-del-duque-na-teneryfie-luksus-historia-i-ogrod-jak-z-bajki/rpkbcgy",
-        "density": 0.94
+        "title": "Boom na longevity wśród zamożnych. „Kiedyś na imprezach rozmawiało się o sztuce czy samolotach. Teraz rozmawiamy o wynikach naszych badań zdrowotnych”",
+        "url": "https://www.forbes.pl/biznes/ellison-thiel-i-altman-boom-na-longevity-wsrod-zamoznych/4y4r85v",
+        "density": 4.36
       },
       "rank": 1
+    },
+    {
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2558,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.39,
+      "top_offenses": [
+        {
+          "term": "eskalacj",
+          "count": 1,
+          "polish_equivalent": "zaostrzenie konfliktu"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Trump ma rozważać kolejny atak na Iran. Teheran: Jesteśmy gotowi do wojny jak nigdy dotąd",
+        "url": "https://www.rp.pl/konflikty-zbrojne/art45703011-trump-ma-rozwazac-kolejny-atak-na-iran-teheran-jestesmy-gotowi-do-wojny-jak-nigdy-dotad",
+        "density": 1.71
+      },
+      "rank": 2
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 1750,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 2
-    },
-    {
-      "name": "Kurier Poranny",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1778,
+      "total_words": 2488,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -58,11 +73,11 @@
       "rank": 3
     },
     {
-      "name": "Nowa Trybuna Opolska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Kurier Poranny",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2849,
+      "total_words": 1900,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -71,60 +86,75 @@
       "rank": 4
     },
     {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
+      "name": "Nowa Trybuna Opolska",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2338,
+      "items_analyzed": 4,
+      "total_words": 869,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 5
-    },
-    {
-      "name": "Serwis Samorządowy PAP",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 9486,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 6
     }
   ],
   "authors_ranking": [
+    {
+      "name": "Artur Bartkiewicz, Ada Michalak",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 585,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 1.71,
+      "top_offenses": [
+        {
+          "term": "eskalacj",
+          "count": 1,
+          "polish_equivalent": "zaostrzenie konfliktu"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "Trump ma rozważać kolejny atak na Iran. Teheran: Jesteśmy gotowi do wojny jak nigdy dotąd",
+        "url": "https://www.rp.pl/konflikty-zbrojne/art45703011-trump-ma-rozwazac-kolejny-atak-na-iran-teheran-jestesmy-gotowi-do-wojny-jak-nigdy-dotad",
+        "density": 1.71
+      },
+      "rank": 1
+    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 5128,
-      "ponglish_count": 2,
-      "weighted_score": 2.0,
-      "ponglish_density_per_1k": 0.39,
+      "total_words": 8409,
+      "ponglish_count": 6,
+      "weighted_score": 6.3,
+      "ponglish_density_per_1k": 0.75,
       "top_offenses": [
         {
-          "term": "mindset",
-          "count": 1,
-          "polish_equivalent": "nastawienie / sposób myślenia"
+          "term": "research",
+          "count": 2,
+          "polish_equivalent": "analiza / badanie"
         },
         {
           "term": "pitch",
           "count": 1,
           "polish_equivalent": "prezentacja / oferta"
+        },
+        {
+          "term": "branding",
+          "count": 1,
+          "polish_equivalent": "budowanie marki"
         }
       ],
       "worst_offense_source": {
-        "title": "Bahía del Duque – kameralna posiadłość w ogrodzie nad oceanem",
-        "url": "https://www.forbes.pl/life/bahia-del-duque-na-teneryfie-luksus-historia-i-ogrod-jak-z-bajki/rpkbcgy",
-        "density": 0.94
+        "title": "Boom na longevity wśród zamożnych. „Kiedyś na imprezach rozmawiało się o sztuce czy samolotach. Teraz rozmawiamy o wynikach naszych badań zdrowotnych”",
+        "url": "https://www.forbes.pl/biznes/ellison-thiel-i-altman-boom-na-longevity-wsrod-zamoznych/4y4r85v",
+        "density": 4.36
       },
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "(adek)",
@@ -137,27 +167,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "Ada Michalak",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 399,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 3
-    },
-    {
-      "name": "Adam Zygiel",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 163,
+      "total_words": 376,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -166,11 +183,11 @@
       "rank": 4
     },
     {
-      "name": "Agnieszka Aulich",
-      "outlet": "Kurier Poranny",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 464,
+      "items_analyzed": 5,
+      "total_words": 2488,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -179,11 +196,11 @@
       "rank": 5
     },
     {
-      "name": "Agnieszka Jasińska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Jan Skoumal",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 820,
+      "items_analyzed": 2,
+      "total_words": 1451,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -192,11 +209,11 @@
       "rank": 6
     },
     {
-      "name": "Aneta Kolesińska",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Kamil Nadolski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 690,
+      "total_words": 146,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -205,11 +222,11 @@
       "rank": 7
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Mirosław Dragon",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1750,
+      "items_analyzed": 3,
+      "total_words": 638,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -218,11 +235,11 @@
       "rank": 8
     },
     {
-      "name": "Izabela Popko",
-      "outlet": "Rzeczpospolita",
+      "name": "Wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 591,
+      "total_words": 231,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -231,121 +248,17 @@
       "rank": 9
     },
     {
-      "name": "Kamil Nadolski",
-      "outlet": "Rzeczpospolita",
+      "name": "adek",
+      "outlet": "Kurier Poranny",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 908,
+      "items_analyzed": 3,
+      "total_words": 1130,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 10
-    },
-    {
-      "name": "Kurier Poranny (Redakcja)",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 115,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 11
-    },
-    {
-      "name": "Małgorzata Krzystała",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 277,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 12
-    },
-    {
-      "name": "Mirosław Dragon",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 29,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 13
-    },
-    {
-      "name": "Sławomir Draguła",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 810,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 14
-    },
-    {
-      "name": "mad",
-      "outlet": "Kurier Poranny",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 429,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 15
-    },
-    {
-      "name": "mcelmer",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 3572,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 16
-    },
-    {
-      "name": "morlowska123",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 3298,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 17
-    },
-    {
-      "name": "mrozalska",
-      "outlet": "Serwis Samorządowy PAP",
-      "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 2616,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 18
     },
     {
       "name": "redakcja Regiodom, adwokat Joanna Wajsnis",
@@ -358,20 +271,7 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 19
-    },
-    {
-      "name": "wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 500,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 20
+      "rank": 11
     }
   ]
 }
