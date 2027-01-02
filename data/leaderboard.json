@@ -1,53 +1,66 @@
 {
-  "generated_at_utc": "2027-01-01 14:30 UTC",
-  "total_items_analyzed": 28,
-  "total_words_processed": 22230,
+  "generated_at_utc": "2027-01-02 13:00 UTC",
+  "total_items_analyzed": 29,
+  "total_words_processed": 23900,
   "outlets_ranking": [
+    {
+      "name": "Rzeczpospolita",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 5,
+      "total_words": 2884,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.35,
+      "top_offenses": [
+        {
+          "term": "eskalacj",
+          "count": 1,
+          "polish_equivalent": "zaostrzenie konfliktu"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "USA i Izrael uderzyły w Iran. Co wiadomo o atakach i sytuacji w regionie",
+        "url": "https://www.rp.pl/konflikty-zbrojne/art45707251-usa-i-izrael-uderzyly-w-iran-co-wiadomo-o-atakach-i-sytuacji-w-regionie",
+        "density": 0.62
+      },
+      "rank": 1
+    },
     {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 10350,
-      "ponglish_count": 4,
-      "weighted_score": 4.3,
-      "ponglish_density_per_1k": 0.42,
+      "total_words": 10395,
+      "ponglish_count": 2,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.19,
       "top_offenses": [
         {
           "term": "feedback",
           "count": 2,
           "polish_equivalent": "informacja zwrotna"
-        },
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
-        },
-        {
-          "term": "event",
-          "count": 1,
-          "polish_equivalent": "wydarzenie"
         }
       ],
       "worst_offense_source": {
-        "title": "W korpo wspiął się od „zera” do zarządu. We własnej firmie zderzył się ze ścianą. „Straciłem kluczowych klientów i ok. 200 tys. zł”",
-        "url": "https://www.forbes.pl/biznes/z-korpo-do-wlasnej-dzialalnosci-za-bledy-zaplacili-z-wlasnej-kieszeni/6wyflkx",
-        "density": 1.11
+        "title": "Najpierw zły czas, potem za duże kwalifikacje albo brak rynku. Menedżerowie i specjaliści miesiącami szukają pracy. „Jest trudniej niż w pandemii”",
+        "url": "https://www.forbes.pl/praca/menedzerowie-i-specjalisci-miesiacami-szukaja-pracy-jest-trudniej-niz-w-pandemii/nsrl8lc",
+        "density": 0.78
       },
-      "rank": 1
+      "rank": 2
     },
     {
       "name": "Fakt",
       "outlet": "Fakt",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 2629,
+      "total_words": 2420,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 2
+      "rank": 3
     },
     {
       "name": "Kurier Poranny",
@@ -60,27 +73,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 3
+      "rank": 4
     },
     {
       "name": "Nowa Trybuna Opolska",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
-      "items_analyzed": 3,
-      "total_words": 1474,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 4
-    },
-    {
-      "name": "Rzeczpospolita",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 1387,
+      "items_analyzed": 4,
+      "total_words": 1811,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -104,57 +104,57 @@
   ],
   "authors_ranking": [
     {
+      "name": "Ada Michalak",
+      "outlet": "Rzeczpospolita",
+      "source_type": "press",
+      "items_analyzed": 2,
+      "total_words": 2051,
+      "ponglish_count": 1,
+      "weighted_score": 1.0,
+      "ponglish_density_per_1k": 0.49,
+      "top_offenses": [
+        {
+          "term": "eskalacj",
+          "count": 1,
+          "polish_equivalent": "zaostrzenie konfliktu"
+        }
+      ],
+      "worst_offense_source": {
+        "title": "USA i Izrael uderzyły w Iran. Co wiadomo o atakach i sytuacji w regionie",
+        "url": "https://www.rp.pl/konflikty-zbrojne/art45707251-usa-i-izrael-uderzyly-w-iran-co-wiadomo-o-atakach-i-sytuacji-w-regionie",
+        "density": 0.62
+      },
+      "rank": 1
+    },
+    {
       "name": "Forbes Polska",
       "outlet": "Forbes Polska",
       "source_type": "press",
       "items_analyzed": 5,
-      "total_words": 10350,
-      "ponglish_count": 4,
-      "weighted_score": 4.3,
-      "ponglish_density_per_1k": 0.42,
+      "total_words": 10395,
+      "ponglish_count": 2,
+      "weighted_score": 2.0,
+      "ponglish_density_per_1k": 0.19,
       "top_offenses": [
         {
           "term": "feedback",
           "count": 2,
           "polish_equivalent": "informacja zwrotna"
-        },
-        {
-          "term": "piwot",
-          "count": 1,
-          "polish_equivalent": "zwrot strategiczny / zmiana kierunku"
-        },
-        {
-          "term": "event",
-          "count": 1,
-          "polish_equivalent": "wydarzenie"
         }
       ],
       "worst_offense_source": {
-        "title": "W korpo wspiął się od „zera” do zarządu. We własnej firmie zderzył się ze ścianą. „Straciłem kluczowych klientów i ok. 200 tys. zł”",
-        "url": "https://www.forbes.pl/biznes/z-korpo-do-wlasnej-dzialalnosci-za-bledy-zaplacili-z-wlasnej-kieszeni/6wyflkx",
-        "density": 1.11
+        "title": "Najpierw zły czas, potem za duże kwalifikacje albo brak rynku. Menedżerowie i specjaliści miesiącami szukają pracy. „Jest trudniej niż w pandemii”",
+        "url": "https://www.forbes.pl/praca/menedzerowie-i-specjalisci-miesiacami-szukaja-pracy-jest-trudniej-niz-w-pandemii/nsrl8lc",
+        "density": 0.78
       },
-      "rank": 1
-    },
-    {
-      "name": "Ada Michalak",
-      "outlet": "Rzeczpospolita",
-      "source_type": "press",
-      "items_analyzed": 2,
-      "total_words": 653,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
       "rank": 2
     },
     {
-      "name": "Fakt",
-      "outlet": "Fakt",
+      "name": "Artur Bartkiewicz",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
-      "items_analyzed": 5,
-      "total_words": 2629,
+      "items_analyzed": 1,
+      "total_words": 99,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -163,11 +163,11 @@
       "rank": 3
     },
     {
-      "name": "Filip Frydrykiewicz, PAP",
-      "outlet": "Rzeczpospolita",
+      "name": "Bartłomiej Romanek",
+      "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 488,
+      "total_words": 539,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -176,11 +176,11 @@
       "rank": 4
     },
     {
-      "name": "Jacek Dziedzina",
-      "outlet": "Rzeczpospolita",
+      "name": "Fakt",
+      "outlet": "Fakt",
       "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 142,
+      "items_analyzed": 5,
+      "total_words": 2420,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -189,17 +189,30 @@
       "rank": 5
     },
     {
-      "name": "Jacek Marczyński",
+      "name": "Joanna Kamińska",
       "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 104,
+      "total_words": 560,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 6
+    },
+    {
+      "name": "Kamil Lorańczyk",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 489,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 7
     },
     {
       "name": "Kurier Poranny (Redakcja)",
@@ -212,27 +225,14 @@
       "ponglish_density_per_1k": 0.0,
       "top_offenses": [],
       "worst_offense_source": null,
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "Mirosław Dragon",
       "outlet": "Nowa Trybuna Opolska",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 311,
-      "ponglish_count": 0,
-      "weighted_score": 0.0,
-      "ponglish_density_per_1k": 0.0,
-      "top_offenses": [],
-      "worst_offense_source": null,
-      "rank": 8
-    },
-    {
-      "name": "Sławomir Draguła",
-      "outlet": "Nowa Trybuna Opolska",
-      "source_type": "press",
-      "items_analyzed": 1,
-      "total_words": 810,
+      "total_words": 269,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -241,11 +241,11 @@
       "rank": 9
     },
     {
-      "name": "Wr&oacute;żka Ekspiria",
-      "outlet": "Nowa Trybuna Opolska",
+      "name": "Robert Przybylski",
+      "outlet": "Rzeczpospolita",
       "source_type": "press",
       "items_analyzed": 1,
-      "total_words": 353,
+      "total_words": 174,
       "ponglish_count": 0,
       "weighted_score": 0.0,
       "ponglish_density_per_1k": 0.0,
@@ -317,6 +317,19 @@
       "top_offenses": [],
       "worst_offense_source": null,
       "rank": 15
+    },
+    {
+      "name": "wr&oacute;żka Ekspiria",
+      "outlet": "Nowa Trybuna Opolska",
+      "source_type": "press",
+      "items_analyzed": 1,
+      "total_words": 514,
+      "ponglish_count": 0,
+      "weighted_score": 0.0,
+      "ponglish_density_per_1k": 0.0,
+      "top_offenses": [],
+      "worst_offense_source": null,
+      "rank": 16
     }
   ]
 }
